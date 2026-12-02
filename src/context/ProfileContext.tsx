@@ -1,78 +1,35 @@
 import React, { createContext, useContext, useState } from 'react';
+import { PERSONAL_CONFIG } from '../data/config';
+import { PROJECTS_DATA } from '../data/projects';
+import { Project } from '../types';
 
-export interface CaseStudyItem {
-  id: string;
-  title: string;
-  summary: string;
-  metrics: string;
-  link: string;
-  tag: string;
-}
-
-export interface ProfileData {
+export interface PortfolioContent {
   name: string;
-  title: string;
-  statusBadge: string;
-  valueProposition: string;
-  aboutTitle: string;
-  aboutParagraph1: string;
-  aboutParagraph2: string;
+  role: string;
+  tagline: string;
+  supportingCopy: string;
   email: string;
   linkedin: string;
   github: string;
-  caseStudies: CaseStudyItem[];
+  projects: Project[];
 }
 
-const DEFAULT_PROFILE_DATA: ProfileData = {
-  name: "B. Ramkumar",
-  title: "AI Product Manager",
-  statusBadge: "Available for AI PM Opportunities & Advisory",
-  valueProposition:
-    "I bridge the gap between foundation models and high-stakes enterprise reality by shipping production LLM workflows, robust guardrails, and deterministic evaluation suites. I transform ambiguous AI capabilities into resilient, measurable products that drive verifiable business value.",
-  aboutTitle: "Engineering Defensible AI Products with Zero-Hallucination Guardrails",
-  aboutParagraph1:
-    "As an AI Product Manager, I operate at the intersection of generative AI, system architecture, and product ergonomics. Rather than chasing superficial demo impressions, I specialize in the hard engineering and operational challenges required to make AI enterprise-grade: architecting multi-stage RAG pipelines, enforcing deterministic schema compliance, and eliminating hallucinations in mission-critical environments.",
-  aboutParagraph2:
-    "From public procurement compliance engines (e-PRAMAAN) to autonomous agentic checkout telemetry (PayPilot), I believe production AI is won or lost on evaluation rigor. I establish quantitative offline eval harnesses, latency SLAs, and human-in-the-loop audit trails before anything touches real users.",
-  email: "ramkumaroffical2008@gmail.com",
-  linkedin: "https://www.linkedin.com/in/ramkumar-balamurugan-39a87b331",
-  github: "https://github.com/Ramkumar152008",
-  caseStudies: [
-    {
-      id: "e-pramaan",
-      title: "e-PRAMAAN: AI Procurement Compliance & Rule Engine",
-      summary:
-        "Deterministic multi-modal document extraction and statutory rule-verification platform engineered for government procurement officers on GeM.",
-      metrics: ">70% verification cycle reduction with 0% statutory hallucination risk",
-      link: "/projects/e-pramaan",
-      tag: "GovTech • LLM Workflows & Guardrails",
-    },
-    {
-      id: "paypilot",
-      title: "PayPilot: Autonomous Agentic Commerce & Routing",
-      summary:
-        "Intelligent payment orchestration and merchant growth engine with autonomous multi-agent failover and conversion telemetry.",
-      metrics: "18.4% failed checkout recovery at sub-120ms latency",
-      link: "/projects/paypilot",
-      tag: "FinTech • Multi-Agent Telemetry & Evals",
-    },
-    {
-      id: "shiksharika",
-      title: "Shiksharika: AI-Assisted Curricular Knowledge Hub",
-      summary:
-        "Structured educational repository featuring semantic search, intelligent curriculum indexing, and collaborative peer learning.",
-      metrics: "Sub-10s resource discovery and 4.8/5 CSAT rating",
-      link: "/projects/shiksharika",
-      tag: "EdTech • Semantic Search & RAG",
-    },
-  ],
+const DEFAULT_CONTENT: PortfolioContent = {
+  name: PERSONAL_CONFIG.name,
+  role: PERSONAL_CONFIG.role,
+  tagline: PERSONAL_CONFIG.tagline,
+  supportingCopy: PERSONAL_CONFIG.supportingCopy,
+  email: PERSONAL_CONFIG.links.email,
+  linkedin: PERSONAL_CONFIG.links.linkedin,
+  github: PERSONAL_CONFIG.links.github,
+  projects: PROJECTS_DATA,
 };
 
-const STORAGE_KEY = 'ai_pm_portfolio_profile_data_v1';
-const AUTH_KEY = 'ai_pm_portfolio_is_unlocked_v1';
+const STORAGE_KEY = 'rk_portfolio_custom_content_v1';
+const AUTH_KEY = 'rk_portfolio_editor_unlocked_v1';
 
 // One-way SHA-256 hash of the administrator passkey (plaintext password is never stored or exposed)
-const PASS_HASH = 'cd96142b14d184a90d1131d71b70e236e6f3a81d5c5dea28a4be8c22e1b946c5';
+const PASS_HASH = '8a8cbfb81277e8813dcc9695c98ee20110986f003a0d9d4df49b051e4d0dd632';
 
 const hashPass = async (str: string): Promise<string> => {
   const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
@@ -82,7 +39,7 @@ const hashPass = async (str: string): Promise<string> => {
 };
 
 interface ProfileContextType {
-  profile: ProfileData;
+  content: PortfolioContent;
   isUnlocked: boolean;
   isPasswordModalOpen: boolean;
   isEditModalOpen: boolean;
@@ -92,24 +49,24 @@ interface ProfileContextType {
   closeEditModal: () => void;
   unlockWithPassword: (password: string) => Promise<{ success: boolean; message: string }>;
   lockEditor: () => void;
-  saveProfile: (updatedData: ProfileData) => void;
+  saveContent: (updated: PortfolioContent) => void;
   resetToDefaults: () => void;
 }
 
 const ProfileContext = createContext<ProfileContextType | undefined>(undefined);
 
 export const ProfileProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [profile, setProfile] = useState<ProfileData>(() => {
+  const [content, setContent] = useState<PortfolioContent>(() => {
     try {
       const saved = localStorage.getItem(STORAGE_KEY);
       if (saved) {
         const parsed = JSON.parse(saved);
-        return { ...DEFAULT_PROFILE_DATA, ...parsed };
+        return { ...DEFAULT_CONTENT, ...parsed };
       }
     } catch (e) {
-      console.warn('Failed to load profile from localStorage:', e);
+      console.warn('Failed to load portfolio content from localStorage:', e);
     }
-    return DEFAULT_PROFILE_DATA;
+    return DEFAULT_CONTENT;
   });
 
   const [isUnlocked, setIsUnlocked] = useState<boolean>(() => {
@@ -153,28 +110,28 @@ export const ProfileProvider: React.FC<{ children: React.ReactNode }> = ({ child
     setIsEditModalOpen(false);
   };
 
-  const saveProfile = (updatedData: ProfileData) => {
-    setProfile(updatedData);
+  const saveContent = (updated: PortfolioContent) => {
+    setContent(updated);
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(updatedData));
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(updated));
     } catch (e) {
-      console.warn('Failed to save profile to localStorage:', e);
+      console.warn('Failed to save portfolio content to localStorage:', e);
     }
   };
 
   const resetToDefaults = () => {
-    setProfile(DEFAULT_PROFILE_DATA);
+    setContent(DEFAULT_CONTENT);
     try {
       localStorage.removeItem(STORAGE_KEY);
     } catch (e) {
-      console.warn('Failed to clear profile from localStorage:', e);
+      console.warn('Failed to clear portfolio content from localStorage:', e);
     }
   };
 
   return (
     <ProfileContext.Provider
       value={{
-        profile,
+        content,
         isUnlocked,
         isPasswordModalOpen,
         isEditModalOpen,
@@ -184,7 +141,7 @@ export const ProfileProvider: React.FC<{ children: React.ReactNode }> = ({ child
         closeEditModal,
         unlockWithPassword,
         lockEditor,
-        saveProfile,
+        saveContent,
         resetToDefaults,
       }}
     >

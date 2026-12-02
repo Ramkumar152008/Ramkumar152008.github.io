@@ -2,11 +2,13 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Github, Linkedin, Mail, ArrowUpRight } from 'lucide-react';
 import { PERSONAL_CONFIG } from '../../data/config';
+import { useProfile } from '../../context/ProfileContext';
 
 export const Footer: React.FC = () => {
-  const emailHref = PERSONAL_CONFIG.links.email.startsWith('mailto:') 
-    ? PERSONAL_CONFIG.links.email 
-    : `mailto:${PERSONAL_CONFIG.links.email}`;
+  const { openEditModal, content } = useProfile();
+  const emailHref = content.email.startsWith('mailto:') 
+    ? content.email 
+    : `mailto:${content.email}`;
 
   return (
     <footer className="border-t border-slate-200 bg-slate-50/90 pt-14 pb-10 px-4 sm:px-6 lg:px-8">
@@ -15,19 +17,24 @@ export const Footer: React.FC = () => {
           
           {/* Brand & Positioning */}
           <div className="md:col-span-6 space-y-3">
-            <Link to="/" className="inline-flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-xl bg-white border-2 border-sky-400 flex items-center justify-center shadow-xs">
+            <div className="inline-flex items-center gap-2.5">
+              <button
+                type="button"
+                onClick={openEditModal}
+                className="w-8 h-8 rounded-xl bg-white border-2 border-sky-400 hover:border-sky-500 flex items-center justify-center shadow-xs transition-all cursor-pointer focus:outline-none"
+                aria-label="RK"
+              >
                 <span className="font-extrabold text-xs text-slate-900">RK</span>
-              </div>
-              <span className="font-bold text-lg tracking-tight text-slate-900">
-                {PERSONAL_CONFIG.name}
-              </span>
-            </Link>
+              </button>
+              <Link to="/" className="font-bold text-lg tracking-tight text-slate-900 hover:text-sky-600 transition-colors">
+                {content.name}
+              </Link>
+            </div>
             <p className="text-xs font-semibold text-sky-700">
-              {PERSONAL_CONFIG.role} · {PERSONAL_CONFIG.positioning}
+              {content.role} · {PERSONAL_CONFIG.positioning}
             </p>
             <p className="text-sm text-slate-600 max-w-md leading-relaxed font-normal">
-              {PERSONAL_CONFIG.supportingCopy}
+              {content.supportingCopy}
             </p>
           </div>
 

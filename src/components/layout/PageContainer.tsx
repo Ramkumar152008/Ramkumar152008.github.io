@@ -2,6 +2,8 @@ import React from 'react';
 import { Navbar } from './Navbar';
 import { Footer } from './Footer';
 import { SEOHead } from '../common/SEOHead';
+import { PasswordModal } from '../profile/PasswordModal';
+import { EditProfileModal } from '../profile/EditProfileModal';
 
 export interface PageContainerProps {
   children: React.ReactNode;
@@ -33,6 +35,8 @@ export const PageContainer: React.FC<PageContainerProps> = ({
       </main>
 
       <Footer />
+      <PasswordModal />
+      <EditProfileModal />
     </div>
   );
 };
