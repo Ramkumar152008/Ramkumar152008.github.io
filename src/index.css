@@ -4,24 +4,29 @@
 
 @layer base {
   :root {
-    --bg-primary: #FFFFFF;
-    --bg-secondary: #F8FAFC;
-    --bg-blue-section: #F0F9FF;
-    --border-color: #E2E8F0;
-    --accent-sky: #0EA5E9;
-    --text-primary: #0F172A;
-    --text-secondary: #475569;
+    --bg-primary: #F7F5F2;
+    --bg-secondary: #EFECE5;
+    --bg-blue-section: #F6ECE6;
+    --border-color: #E6E1DA;
+    --accent-sky: #B84A24;
+    --text-primary: #181816;
+    --text-secondary: #524D49;
   }
 
   html {
     color-scheme: light;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    font-family: 'Instrument Sans', system-ui, sans-serif;
   }
 
   body {
-    background-color: #FFFFFF;
-    color: #0F172A;
+    background-color: #F7F5F2;
+    color: #181816;
     overflow-x: hidden;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Space Grotesk', sans-serif;
   }
 
   /* Clean light scrollbar */
@@ -63,8 +68,8 @@
 
   .card-hover-lift:hover {
     transform: translateY(-2px);
-    box-shadow: 0 8px 24px -4px rgba(14, 165, 233, 0.1), 0 2px 6px -1px rgba(15, 23, 42, 0.04);
-    border-color: #BAE6FD;
+    box-shadow: 0 8px 24px -4px rgba(184, 74, 36, 0.1), 0 2px 6px -1px rgba(24, 24, 22, 0.04);
+    border-color: #B84A24;
   }
 }
 

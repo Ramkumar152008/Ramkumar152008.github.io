@@ -11,9 +11,9 @@ export const Footer: React.FC = () => {
     : `mailto:${content.email}`;
 
   return (
-    <footer className="border-t border-slate-200 bg-slate-50/90 pt-14 pb-10 px-4 sm:px-6 lg:px-8">
+    <footer className="border-t border-[#E6E1DA] bg-[#EFECE5]/70 pt-14 pb-10 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto space-y-10">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-slate-200">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-[#E6E1DA]">
           
           {/* Brand & Positioning */}
           <div className="md:col-span-6 space-y-3">
@@ -21,19 +21,19 @@ export const Footer: React.FC = () => {
               <button
                 type="button"
                 onClick={openEditModal}
-                className="w-8 h-8 rounded-xl bg-white border-2 border-sky-400 hover:border-sky-500 flex items-center justify-center shadow-xs transition-all cursor-pointer focus:outline-none"
+                className="w-9 h-9 rounded-xl bg-[#F7F5F2] border border-[#E6E1DA] hover:border-[#B84A24] flex items-center justify-center shadow-xs overflow-hidden transition-all cursor-pointer focus:outline-none"
                 aria-label="RK"
               >
-                <span className="font-extrabold text-xs text-slate-900">RK</span>
+                <img src="/rk-logo.jpg" alt="RK Logo" className="w-full h-full object-cover" />
               </button>
-              <Link to="/" className="font-bold text-lg tracking-tight text-slate-900 hover:text-sky-600 transition-colors">
+              <Link to="/" className="font-bold text-lg tracking-tight text-[#181816] hover:text-[#B84A24] transition-colors">
                 {content.name}
               </Link>
             </div>
-            <p className="text-xs font-semibold text-sky-700">
+            <p className="text-xs font-semibold text-[#B84A24]">
               {content.role} · {PERSONAL_CONFIG.positioning}
             </p>
-            <p className="text-sm text-slate-600 max-w-md leading-relaxed font-normal">
+            <p className="text-sm text-[#524D49] max-w-md leading-relaxed font-normal">
               {content.supportingCopy}
             </p>
           </div>

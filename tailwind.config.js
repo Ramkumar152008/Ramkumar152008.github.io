@@ -9,35 +9,35 @@ export default {
     extend: {
       colors: {
         bg: {
-          DEFAULT: '#FFFFFF',
-          secondary: '#F8FAFC',
-          blueSection: '#F0F9FF',
+          DEFAULT: '#F7F5F2',
+          secondary: '#EFECE5',
+          blueSection: '#F6ECE6',
           card: '#FFFFFF',
-          hover: '#F0F9FF',
-          surface: '#F8FAFC',
-          subtle: '#F1F5F9',
+          hover: '#F5F2EC',
+          surface: '#F7F5F2',
+          subtle: '#EFECE6',
         },
         border: {
-          DEFAULT: '#E2E8F0',
-          subtle: '#F1F5F9',
-          accent: '#0EA5E9',
-          skyLight: '#BAE6FD',
-          active: '#0284C7',
+          DEFAULT: '#E6E1DA',
+          subtle: '#EFECE6',
+          accent: '#B84A24',
+          skyLight: '#FFECE7',
+          active: '#973311',
         },
         accent: {
-          DEFAULT: '#0EA5E9', // Primary Sky Blue
-          hover: '#0284C7',
-          light: '#38BDF8',
-          subtle: '#F0F9FF',
-          border: '#BAE6FD',
-          dark: '#0369A1',
+          DEFAULT: '#B84A24', // Warm Terracotta
+          hover: '#973311',
+          light: '#D96B43',
+          subtle: '#FFECE7',
+          border: '#E6E1DA',
+          dark: '#973311',
         },
         text: {
-          primary: '#0F172A',   // Dark Navy / Slate-900
-          secondary: '#475569', // Slate-600
-          muted: '#64748B',     // Slate-500
-          light: '#94A3B8',     // Slate-400
-          faint: '#CBD5E1',     // Slate-300
+          primary: '#181816',   // Warm Charcoal Ink
+          secondary: '#524D49', // Warm Slate
+          muted: '#78726C',     // Warm Outline/Muted
+          light: '#A68B83',
+          faint: '#E6E1DA',
         },
         success: {
           DEFAULT: '#16A34A',
@@ -46,8 +46,9 @@ export default {
         },
       },
       fontFamily: {
-        sans: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
-        mono: ['JetBrains Mono', 'monospace'],
+        sans: ['Instrument Sans', 'Space Grotesk', 'system-ui', 'sans-serif'],
+        display: ['Space Grotesk', 'sans-serif'],
+        mono: ['Space Mono', 'monospace'],
         signature: ['Caveat', 'cursive', 'sans-serif'],
       },
       animation: {

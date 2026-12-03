@@ -30,8 +30,8 @@ export const Navbar: React.FC = () => {
       className={cn(
         'fixed top-0 left-0 right-0 z-50 transition-all duration-200 px-4 sm:px-6 lg:px-8',
         isScrolled
-          ? 'py-3 bg-white/95 backdrop-blur-md border-b border-slate-200/90 shadow-sm'
-          : 'py-4 bg-white/90 backdrop-blur-sm border-b border-slate-100'
+          ? 'py-3 bg-[#F7F5F2]/95 backdrop-blur-md border-b border-[#E6E1DA] shadow-sm'
+          : 'py-4 bg-[#F7F5F2]/90 backdrop-blur-sm border-b border-[#E6E1DA]/70'
       )}
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
@@ -43,21 +43,21 @@ export const Navbar: React.FC = () => {
           aria-label={`${PERSONAL_CONFIG.name} - Home`}
         >
           {/* RK Logo box */}
-          <div className="w-9 h-9 rounded-xl bg-white border-2 border-sky-400 group-hover:border-sky-500 group-hover:shadow-sm flex items-center justify-center transition-all">
-            <span className="font-extrabold text-sm text-slate-900 tracking-tight">RK</span>
+          <div className="w-10 h-10 rounded-xl bg-[#F7F5F2] border border-[#E6E1DA] group-hover:border-[#B84A24] group-hover:shadow-sm flex items-center justify-center overflow-hidden transition-all">
+            <img src="/rk-logo.jpg" alt="RK Logo" className="w-full h-full object-cover" />
           </div>
           <div className="flex flex-col">
-            <span className="font-bold text-sm sm:text-base tracking-tight text-slate-900 group-hover:text-sky-600 transition-colors">
+            <span className="font-bold text-sm sm:text-base tracking-tight text-[#181816] group-hover:text-[#B84A24] transition-colors">
               {PERSONAL_CONFIG.name}
             </span>
-            <span className="text-[11px] font-semibold text-slate-500 hidden sm:block">
+            <span className="text-[11px] font-semibold text-[#524D49] hidden sm:block">
               {PERSONAL_CONFIG.role}
             </span>
           </div>
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-1 bg-slate-50/90 border border-slate-200/80 px-2 py-1.5 rounded-full shadow-subtle">
+        <nav className="hidden md:flex items-center gap-1 bg-[#EFECE5]/90 border border-[#E6E1DA] px-2 py-1.5 rounded-full shadow-subtle">
           {navLinks.map((item) => {
             const isActive =
               (item.path === '/' && location.pathname === '/') ||
@@ -70,8 +70,8 @@ export const Navbar: React.FC = () => {
                 className={cn(
                   'px-3.5 py-1.5 text-xs font-semibold rounded-full transition-all duration-150',
                   isActive
-                    ? 'bg-sky-500 text-white shadow-xs font-semibold'
-                    : 'text-slate-600 hover:text-slate-900 hover:bg-white'
+                    ? 'bg-[#B84A24] text-white shadow-xs font-semibold'
+                    : 'text-[#524D49] hover:text-[#181816] hover:bg-white'
                 )}
               >
                 {item.label}
