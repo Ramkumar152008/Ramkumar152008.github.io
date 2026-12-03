@@ -50,8 +50,8 @@ export const WorkPage: React.FC = () => {
               className={cn(
                 'px-4 py-1.5 rounded-full text-xs font-semibold transition-all shrink-0 border',
                 filter === cat.id
-                  ? 'bg-sky-500 text-white border-sky-500 shadow-sm'
-                  : 'bg-white border-slate-200 text-slate-600 hover:text-slate-900 hover:border-slate-300 hover:bg-slate-50'
+                  ? 'bg-[#B84A24] text-white border-[#B84A24] shadow-sm'
+                  : 'bg-[#FBF9F6] border-slate-200 text-slate-600 hover:text-slate-900 hover:border-slate-300 hover:bg-slate-50'
               )}
             >
               {cat.label}
@@ -67,14 +67,14 @@ export const WorkPage: React.FC = () => {
               className={cn(
                 'rounded-2xl border transition-all duration-200 p-6 sm:p-8 flex flex-col justify-between shadow-card group',
                 project.isFlagship
-                  ? 'bg-white border-slate-200 hover:border-sky-300 hover:shadow-card-hover lg:col-span-2'
-                  : 'bg-white border-slate-200 hover:border-sky-300 hover:shadow-card-hover'
+                  ? 'bg-[#FBF9F6] border-slate-200 hover:border-[#D96B43] hover:shadow-card-hover lg:col-span-2'
+                  : 'bg-[#FBF9F6] border-slate-200 hover:border-[#D96B43] hover:shadow-card-hover'
               )}
             >
               <div>
                 <div className="flex items-center justify-between gap-3 mb-4">
                   <div className="flex items-center gap-2">
-                    <span className="text-xs font-bold text-sky-700 px-3 py-1 rounded-md bg-sky-50 border border-sky-200">
+                    <span className="text-xs font-bold text-[#973311] px-3 py-1 rounded-md bg-[#FFECE7] border border-[#E6E1DA]">
                       {project.number}
                     </span>
                     {project.isFlagship && (
@@ -93,7 +93,7 @@ export const WorkPage: React.FC = () => {
                   {project.name}
                 </h3>
 
-                <p className="text-sm sm:text-base font-semibold text-sky-600 mb-3">
+                <p className="text-sm sm:text-base font-semibold text-[#B84A24] mb-3">
                   {project.tagline}
                 </p>
 

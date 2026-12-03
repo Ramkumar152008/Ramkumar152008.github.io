@@ -48,7 +48,7 @@ export const PasswordModal: React.FC = () => {
         if (e.target === e.currentTarget) closePasswordModal();
       }}
     >
-      <div className="relative w-full max-w-md bg-white rounded-2xl border border-charcoal-border shadow-xl p-6 sm:p-8 animate-slide-up">
+      <div className="relative w-full max-w-md bg-[#FBF9F6] rounded-2xl border border-charcoal-border shadow-xl p-6 sm:p-8 animate-slide-up">
         {/* Close Button */}
         <button
           onClick={closePasswordModal}

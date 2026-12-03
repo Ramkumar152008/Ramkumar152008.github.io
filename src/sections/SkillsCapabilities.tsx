@@ -25,8 +25,8 @@ export const SkillsCapabilities: React.FC = () => {
               className={cn(
                 'px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all border',
                 activeCategory === cat.category
-                  ? 'bg-sky-500 text-white border-sky-500 shadow-sm'
-                  : 'bg-white border-slate-200 text-slate-700 hover:text-slate-900 hover:border-slate-300 hover:bg-slate-50'
+                  ? 'bg-[#B84A24] text-white border-[#B84A24] shadow-sm'
+                  : 'bg-[#FBF9F6] border-slate-200 text-slate-700 hover:text-slate-900 hover:border-slate-300 hover:bg-slate-50'
               )}
             >
               {cat.category}
@@ -47,14 +47,14 @@ export const SkillsCapabilities: React.FC = () => {
                 {current.skills.map((skill) => (
                   <div
                     key={skill.name}
-                    className="p-4.5 rounded-2xl bg-white border border-slate-200 hover:border-sky-300 hover:shadow-card-hover transition-all flex flex-col justify-between shadow-card"
+                    className="p-4.5 rounded-2xl bg-[#FBF9F6] border border-slate-200 hover:border-[#D96B43] hover:shadow-card-hover transition-all flex flex-col justify-between shadow-card"
                   >
                     <div>
                       <div className="flex items-center justify-between mb-2">
                         <span className="text-sm font-bold text-slate-900 tracking-tight">
                           {skill.name}
                         </span>
-                        <div className="p-1 rounded bg-sky-50 text-sky-600">
+                        <div className="p-1 rounded bg-[#FFECE7] text-[#B84A24]">
                           <Check className="w-3.5 h-3.5" />
                         </div>
                       </div>

@@ -43,7 +43,7 @@ export const CaseStudyPage: React.FC = () => {
         <div className="flex items-center justify-between pb-6 border-b border-slate-200 mb-8">
           <Link
             to="/work"
-            className="inline-flex items-center gap-2 text-xs font-semibold text-slate-600 hover:text-sky-600 transition-colors"
+            className="inline-flex items-center gap-2 text-xs font-semibold text-slate-600 hover:text-[#B84A24] transition-colors"
           >
             <ArrowLeft className="w-3.5 h-3.5" />
             <span>Back to All Products</span>
@@ -57,7 +57,7 @@ export const CaseStudyPage: React.FC = () => {
         {/* Case Study Header */}
         <header className="space-y-6 pb-12 border-b border-slate-200">
           <div className="flex items-center gap-3">
-            <span className="text-xs font-bold text-sky-700 bg-sky-50 px-3 py-1 rounded-md border border-sky-200">
+            <span className="text-xs font-bold text-[#973311] bg-[#FFECE7] px-3 py-1 rounded-md border border-[#E6E1DA]">
               PRODUCT CASE STUDY {project.number}
             </span>
             {project.isFlagship && (
@@ -71,7 +71,7 @@ export const CaseStudyPage: React.FC = () => {
             {project.name}
           </h1>
 
-          <p className="text-lg sm:text-xl font-semibold text-sky-600 leading-snug">
+          <p className="text-lg sm:text-xl font-semibold text-[#B84A24] leading-snug">
             {project.tagline}
           </p>
 
@@ -117,7 +117,7 @@ export const CaseStudyPage: React.FC = () => {
         <div className="py-12 space-y-16">
           {/* 01 & 02: Problem & Context */}
           <section className="space-y-4">
-            <div className="flex items-center gap-2 text-xs font-bold text-sky-700">
+            <div className="flex items-center gap-2 text-xs font-bold text-[#973311]">
               <span>02. THE PROBLEM & CONTEXT</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
@@ -126,14 +126,14 @@ export const CaseStudyPage: React.FC = () => {
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
               {cs.problem}
             </p>
-            <div className="p-4 rounded-xl bg-slate-50 border-l-4 border-sky-500 text-xs sm:text-sm text-slate-700">
+            <div className="p-4 rounded-xl bg-slate-50 border-l-4 border-[#B84A24] text-xs sm:text-sm text-slate-700">
               <strong>Context: </strong> {cs.context}
             </div>
           </section>
 
           {/* 03: Target Users */}
           <section className="space-y-6">
-            <div className="flex items-center gap-2 text-xs font-bold text-sky-700">
+            <div className="flex items-center gap-2 text-xs font-bold text-[#973311]">
               <span>03. TARGET USERS & PERSONAS</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
@@ -141,7 +141,7 @@ export const CaseStudyPage: React.FC = () => {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               {cs.targetUsers.map((user) => (
-                <div key={user.role} className="p-5 rounded-2xl bg-white border border-slate-200 space-y-2 shadow-card">
+                <div key={user.role} className="p-5 rounded-2xl bg-[#FBF9F6] border border-slate-200 space-y-2 shadow-card">
                   <h4 className="text-sm font-bold text-slate-900">{user.role}</h4>
                   <p className="text-xs text-slate-600">{user.description}</p>
                   <div className="pt-2 border-t border-slate-100 text-xs text-rose-600 font-medium">
@@ -154,7 +154,7 @@ export const CaseStudyPage: React.FC = () => {
 
           {/* 04 & 05: Pain Points & Research */}
           <section className="space-y-6">
-            <div className="flex items-center gap-2 text-xs font-bold text-sky-700">
+            <div className="flex items-center gap-2 text-xs font-bold text-[#973311]">
               <span>05 & 06. USER RESEARCH & DISCOVERY INSIGHTS</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
@@ -165,7 +165,7 @@ export const CaseStudyPage: React.FC = () => {
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <div className="p-5 rounded-2xl bg-white border border-slate-200 space-y-3 shadow-card">
+              <div className="p-5 rounded-2xl bg-[#FBF9F6] border border-slate-200 space-y-3 shadow-card">
                 <h4 className="text-xs uppercase tracking-wider text-rose-600 font-bold">
                   Documented Pain Points
                 </h4>
@@ -179,14 +179,14 @@ export const CaseStudyPage: React.FC = () => {
                 </ul>
               </div>
 
-              <div className="p-5 rounded-2xl bg-white border border-slate-200 space-y-3 shadow-card">
-                <h4 className="text-xs uppercase tracking-wider text-sky-700 font-bold">
+              <div className="p-5 rounded-2xl bg-[#FBF9F6] border border-slate-200 space-y-3 shadow-card">
+                <h4 className="text-xs uppercase tracking-wider text-[#973311] font-bold">
                   Key Research Insights
                 </h4>
                 <ul className="space-y-2">
                   {cs.research.keyInsights.map((insight, i) => (
                     <li key={i} className="flex items-start gap-2 text-xs sm:text-sm text-slate-600">
-                      <span className="text-sky-500 font-bold">✓</span>
+                      <span className="text-[#B84A24] font-bold">✓</span>
                       <span>{insight}</span>
                     </li>
                   ))}
@@ -197,13 +197,13 @@ export const CaseStudyPage: React.FC = () => {
 
           {/* 07 & 08: Opportunity & Product Hypothesis */}
           <section className="p-6 sm:p-8 rounded-2xl bg-slate-50 border border-slate-200 space-y-4">
-            <div className="flex items-center gap-2 text-xs font-bold text-sky-700">
+            <div className="flex items-center gap-2 text-xs font-bold text-[#973311]">
               <span>08. PRODUCT HYPOTHESIS</span>
             </div>
             <h3 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
               Framing the Solution
             </h3>
-            <blockquote className="p-4 rounded-xl bg-white border-l-4 border-sky-500 text-sm sm:text-base font-semibold text-sky-900 leading-relaxed italic shadow-xs">
+            <blockquote className="p-4 rounded-xl bg-[#FBF9F6] border-l-4 border-[#B84A24] text-sm sm:text-base font-semibold text-sky-900 leading-relaxed italic shadow-xs">
               "{cs.hypothesis}"
             </blockquote>
             <p className="text-xs sm:text-sm text-slate-600">
@@ -213,7 +213,7 @@ export const CaseStudyPage: React.FC = () => {
 
           {/* 09 & 10: Solution & User Journey */}
           <section className="space-y-6">
-            <div className="flex items-center gap-2 text-xs font-bold text-sky-700">
+            <div className="flex items-center gap-2 text-xs font-bold text-[#973311]">
               <span>10. END-TO-END PRODUCT FLOW</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
@@ -227,7 +227,7 @@ export const CaseStudyPage: React.FC = () => {
 
           {/* 11: Key Features */}
           <section className="space-y-6">
-            <div className="flex items-center gap-2 text-xs font-bold text-sky-700">
+            <div className="flex items-center gap-2 text-xs font-bold text-[#973311]">
               <span>11. KEY PRODUCT FEATURES</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
@@ -235,7 +235,7 @@ export const CaseStudyPage: React.FC = () => {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {cs.features.map((feat) => (
-                <div key={feat.title} className="p-6 rounded-2xl bg-white border border-slate-200 space-y-2 shadow-card">
+                <div key={feat.title} className="p-6 rounded-2xl bg-[#FBF9F6] border border-slate-200 space-y-2 shadow-card">
                   <h4 className="text-base font-bold text-slate-900">{feat.title}</h4>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">{feat.description}</p>
                   {feat.impact && (
@@ -250,7 +250,7 @@ export const CaseStudyPage: React.FC = () => {
 
           {/* 12: Product Decisions & Trade-offs (Crucial for PM role!) */}
           <section className="space-y-6">
-            <div className="flex items-center gap-2 text-xs font-bold text-sky-700">
+            <div className="flex items-center gap-2 text-xs font-bold text-[#973311]">
               <span>12. PRODUCT DECISIONS & TRADE-OFFS</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
@@ -259,9 +259,9 @@ export const CaseStudyPage: React.FC = () => {
 
             <div className="space-y-4">
               {cs.productDecisions.map((dec) => (
-                <div key={dec.decision} className="p-6 rounded-2xl bg-white border border-slate-200 space-y-3 shadow-card">
+                <div key={dec.decision} className="p-6 rounded-2xl bg-[#FBF9F6] border border-slate-200 space-y-3 shadow-card">
                   <h4 className="text-base font-bold text-slate-900 flex items-center gap-2">
-                    <Scale className="w-4 h-4 text-sky-500 shrink-0" />
+                    <Scale className="w-4 h-4 text-[#B84A24] shrink-0" />
                     <span>Decision: {dec.decision}</span>
                   </h4>
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm pt-2">
@@ -291,7 +291,7 @@ export const CaseStudyPage: React.FC = () => {
 
           {/* 13: AI Architecture & Pipeline */}
           <section className="space-y-6">
-            <div className="flex items-center gap-2 text-xs font-bold text-sky-700">
+            <div className="flex items-center gap-2 text-xs font-bold text-[#973311]">
               <span>13. AI ARCHITECTURE & GUARDRAILS</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
@@ -314,7 +314,7 @@ export const CaseStudyPage: React.FC = () => {
 
           {/* 14: Technical Architecture */}
           <section className="space-y-6">
-            <div className="flex items-center gap-2 text-xs font-bold text-sky-700">
+            <div className="flex items-center gap-2 text-xs font-bold text-[#973311]">
               <span>14. TECHNICAL ARCHITECTURE</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
@@ -322,19 +322,19 @@ export const CaseStudyPage: React.FC = () => {
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
               <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
-                <span className="text-sky-700 font-bold block mb-1">Frontend UI</span>
+                <span className="text-[#973311] font-bold block mb-1">Frontend UI</span>
                 <p className="text-slate-700">{cs.technicalArchitecture.frontend}</p>
               </div>
               <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
-                <span className="text-sky-700 font-bold block mb-1">Backend & Services</span>
+                <span className="text-[#973311] font-bold block mb-1">Backend & Services</span>
                 <p className="text-slate-700">{cs.technicalArchitecture.backendAndServices}</p>
               </div>
               <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
-                <span className="text-sky-700 font-bold block mb-1">Data & Storage</span>
+                <span className="text-[#973311] font-bold block mb-1">Data & Storage</span>
                 <p className="text-slate-700">{cs.technicalArchitecture.dataAndStorage}</p>
               </div>
               <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
-                <span className="text-sky-700 font-bold block mb-1">Deployment</span>
+                <span className="text-[#973311] font-bold block mb-1">Deployment</span>
                 <p className="text-slate-700">{cs.technicalArchitecture.deployment}</p>
               </div>
             </div>
@@ -342,7 +342,7 @@ export const CaseStudyPage: React.FC = () => {
 
           {/* 16 & 17: Challenges & Iterations */}
           <section className="space-y-6">
-            <div className="flex items-center gap-2 text-xs font-bold text-sky-700">
+            <div className="flex items-center gap-2 text-xs font-bold text-[#973311]">
               <span>17. PRODUCT ITERATIONS & EVOLUTION</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
@@ -351,9 +351,9 @@ export const CaseStudyPage: React.FC = () => {
 
             <div className="space-y-4">
               {cs.iterations.map((iter) => (
-                <div key={iter.version} className="p-5 rounded-2xl bg-white border border-slate-200 space-y-2 text-xs sm:text-sm shadow-card">
+                <div key={iter.version} className="p-5 rounded-2xl bg-[#FBF9F6] border border-slate-200 space-y-2 text-xs sm:text-sm shadow-card">
                   <div className="flex items-center justify-between pb-2 border-b border-slate-100">
-                    <span className="font-bold text-sky-700 bg-sky-50 px-2.5 py-0.5 rounded border border-sky-200">{iter.version}</span>
+                    <span className="font-bold text-[#973311] bg-[#FFECE7] px-2.5 py-0.5 rounded border border-[#E6E1DA]">{iter.version}</span>
                     <span className="text-xs text-slate-500 font-medium">Trigger: {iter.trigger}</span>
                   </div>
                   <p className="text-slate-900"><strong>Change Implemented:</strong> {iter.change}</p>
@@ -366,7 +366,7 @@ export const CaseStudyPage: React.FC = () => {
           {/* 18 & 19: Outcome & Learnings */}
           <section className="p-8 rounded-2xl bg-slate-50 border border-slate-200 space-y-6">
             <div>
-              <div className="flex items-center gap-2 text-xs font-bold text-sky-700 mb-2">
+              <div className="flex items-center gap-2 text-xs font-bold text-[#973311] mb-2">
                 <span>19. PRODUCT BUILDER LEARNINGS</span>
               </div>
               <h3 className="text-2xl font-bold text-slate-900 tracking-tight mb-2">
@@ -379,8 +379,8 @@ export const CaseStudyPage: React.FC = () => {
 
             <div className="space-y-2.5">
               {cs.learnings.map((learn, i) => (
-                <div key={i} className="flex items-start gap-2.5 p-3 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm text-slate-700 shadow-xs">
-                  <CheckCircle2 className="w-4 h-4 text-sky-500 shrink-0 mt-0.5" />
+                <div key={i} className="flex items-start gap-2.5 p-3 rounded-xl bg-[#FBF9F6] border border-slate-200 text-xs sm:text-sm text-slate-700 shadow-xs">
+                  <CheckCircle2 className="w-4 h-4 text-[#B84A24] shrink-0 mt-0.5" />
                   <span className="leading-relaxed">{learn}</span>
                 </div>
               ))}
@@ -389,7 +389,7 @@ export const CaseStudyPage: React.FC = () => {
 
           {/* 20: Future Roadmap */}
           <section className="space-y-4">
-            <div className="flex items-center gap-2 text-xs font-bold text-sky-700">
+            <div className="flex items-center gap-2 text-xs font-bold text-[#973311]">
               <span>20. FUTURE ROADMAP</span>
             </div>
             <h2 className="text-2xl font-bold text-slate-900 tracking-tight">
@@ -397,8 +397,8 @@ export const CaseStudyPage: React.FC = () => {
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               {cs.futureRoadmap.map((item, idx) => (
-                <div key={idx} className="p-4 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm text-slate-700 space-y-1 shadow-card">
-                  <span className="text-xs font-bold text-sky-700 bg-sky-50 px-2 py-0.5 rounded border border-sky-200">Phase 0{idx + 1}</span>
+                <div key={idx} className="p-4 rounded-xl bg-[#FBF9F6] border border-slate-200 text-xs sm:text-sm text-slate-700 space-y-1 shadow-card">
+                  <span className="text-xs font-bold text-[#973311] bg-[#FFECE7] px-2 py-0.5 rounded border border-[#E6E1DA]">Phase 0{idx + 1}</span>
                   <p className="pt-1">{item}</p>
                 </div>
               ))}
@@ -411,7 +411,7 @@ export const CaseStudyPage: React.FC = () => {
           {prevProject ? (
             <Link
               to={`/projects/${prevProject.slug}`}
-              className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-slate-600 hover:text-sky-600 transition-colors"
+              className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-slate-600 hover:text-[#B84A24] transition-colors"
             >
               <ArrowLeft className="w-4 h-4" />
               <span>Previous: {prevProject.name}</span>
@@ -421,7 +421,7 @@ export const CaseStudyPage: React.FC = () => {
           {nextProject ? (
             <Link
               to={`/projects/${nextProject.slug}`}
-              className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-slate-600 hover:text-sky-600 transition-colors"
+              className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-slate-600 hover:text-[#B84A24] transition-colors"
             >
               <span>Next: {nextProject.name}</span>
               <ArrowRight className="w-4 h-4" />

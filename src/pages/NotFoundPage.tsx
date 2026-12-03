@@ -10,7 +10,7 @@ export const NotFoundPage: React.FC = () => {
       description="The requested page could not be found."
     >
       <div className="max-w-2xl mx-auto px-4 py-24 text-center space-y-6">
-        <span className="text-xs font-bold text-sky-700 bg-sky-50 px-3 py-1 rounded-md border border-sky-200 uppercase">
+        <span className="text-xs font-bold text-[#973311] bg-[#FFECE7] px-3 py-1 rounded-md border border-[#E6E1DA] uppercase">
           404 ERROR
         </span>
         <h1 className="text-4xl sm:text-5xl font-extrabold text-slate-900">

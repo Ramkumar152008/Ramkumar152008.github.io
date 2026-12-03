@@ -34,9 +34,9 @@ export const ContactPage: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {/* Left Column: Direct Communication Channels */}
           <div className="space-y-6">
-            <div className="p-6 rounded-2xl bg-white border border-slate-200 space-y-4 shadow-card">
+            <div className="p-6 rounded-2xl bg-[#FBF9F6] border border-slate-200 space-y-4 shadow-card">
               <div className="flex items-center gap-2">
-                <div className="p-1.5 rounded-lg bg-sky-50 text-sky-600">
+                <div className="p-1.5 rounded-lg bg-[#FFECE7] text-[#B84A24]">
                   <Mail className="w-4 h-4" />
                 </div>
                 <h3 className="text-base font-bold text-slate-900">Email Direct</h3>
@@ -49,7 +49,7 @@ export const ContactPage: React.FC = () => {
                 <span className="text-slate-900 font-bold">{emailRaw}</span>
                 <button
                   onClick={handleCopyEmail}
-                  className="p-1.5 rounded-lg bg-white hover:bg-sky-50 text-slate-600 hover:text-sky-600 transition-colors border border-slate-200 shadow-xs"
+                  className="p-1.5 rounded-lg bg-[#FBF9F6] hover:bg-[#FFECE7] text-slate-600 hover:text-[#B84A24] transition-colors border border-slate-200 shadow-xs"
                   title="Copy email to clipboard"
                 >
                   {copied ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Copy className="w-3.5 h-3.5" />}
@@ -67,9 +67,9 @@ export const ContactPage: React.FC = () => {
               </Button>
             </div>
 
-            <div className="p-6 rounded-2xl bg-white border border-slate-200 space-y-4 shadow-card">
+            <div className="p-6 rounded-2xl bg-[#FBF9F6] border border-slate-200 space-y-4 shadow-card">
               <div className="flex items-center gap-2">
-                <div className="p-1.5 rounded-lg bg-sky-50 text-sky-600">
+                <div className="p-1.5 rounded-lg bg-[#FFECE7] text-[#B84A24]">
                   <Linkedin className="w-4 h-4" />
                 </div>
                 <h3 className="text-base font-bold text-slate-900">Professional Network</h3>
@@ -92,9 +92,9 @@ export const ContactPage: React.FC = () => {
 
           {/* Right Column: Code & Availability */}
           <div className="space-y-6">
-            <div className="p-6 rounded-2xl bg-white border border-slate-200 space-y-4 shadow-card">
+            <div className="p-6 rounded-2xl bg-[#FBF9F6] border border-slate-200 space-y-4 shadow-card">
               <div className="flex items-center gap-2">
-                <div className="p-1.5 rounded-lg bg-sky-50 text-sky-600">
+                <div className="p-1.5 rounded-lg bg-[#FFECE7] text-[#B84A24]">
                   <Github className="w-4 h-4" />
                 </div>
                 <h3 className="text-base font-bold text-slate-900">GitHub Profile</h3>
@@ -114,8 +114,8 @@ export const ContactPage: React.FC = () => {
               </Button>
             </div>
 
-            <div className="p-6 rounded-2xl bg-sky-50/60 border border-sky-200 space-y-3 shadow-card">
-              <div className="flex items-center gap-2 text-xs font-bold text-sky-800">
+            <div className="p-6 rounded-2xl bg-[#FFECE7]/60 border border-[#E6E1DA] space-y-3 shadow-card">
+              <div className="flex items-center gap-2 text-xs font-bold text-[#973311]">
                 <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
                 <span>CURRENT AVAILABILITY</span>
               </div>

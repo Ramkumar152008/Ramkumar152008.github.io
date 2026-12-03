@@ -33,12 +33,12 @@ export const Achievements: React.FC = () => {
             return (
               <div
                 key={item.title}
-                className="p-6 rounded-2xl bg-white border border-slate-200 hover:border-sky-300 hover:shadow-card-hover transition-all duration-200 shadow-card flex flex-col justify-between"
+                className="p-6 rounded-2xl bg-[#FBF9F6] border border-slate-200 hover:border-[#D96B43] hover:shadow-card-hover transition-all duration-200 shadow-card flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-3">
                     <div className="flex items-center gap-2">
-                      <div className="p-1 rounded bg-sky-50 border border-sky-200 text-sky-600">
+                      <div className="p-1 rounded bg-[#FFECE7] border border-[#E6E1DA] text-[#B84A24]">
                         <Icon className="w-3.5 h-3.5" />
                       </div>
                       <Badge variant="accent" size="sm">
@@ -52,7 +52,7 @@ export const Achievements: React.FC = () => {
                     {item.title}
                   </h4>
 
-                  <p className="text-xs font-semibold text-sky-700 mb-3">
+                  <p className="text-xs font-semibold text-[#973311] mb-3">
                     {item.issuerOrEvent}
                   </p>
 

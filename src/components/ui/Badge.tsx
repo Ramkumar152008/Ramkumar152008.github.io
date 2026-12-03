@@ -25,20 +25,20 @@ export const Badge: React.FC<BadgeProps> = ({
 
   const variantStyles = {
     default: 'bg-slate-100 text-slate-700 border border-slate-200/80',
-    accent: 'bg-sky-50 text-sky-700 border border-sky-200 font-semibold',
+    accent: 'bg-[#FFECE7] text-[#973311] border border-[#E6E1DA] font-semibold',
     success: 'bg-emerald-50 text-emerald-700 border border-emerald-200',
     warning: 'bg-amber-50 text-amber-700 border border-amber-200',
-    outline: 'bg-white text-slate-600 border border-slate-200',
-    glass: 'bg-white/80 backdrop-blur-md text-slate-800 border border-slate-200',
+    outline: 'bg-[#FBF9F6] text-slate-600 border border-slate-200',
+    glass: 'bg-[#FBF9F6]/80 backdrop-blur-md text-slate-800 border border-slate-200',
   };
 
   const dotColors = {
     default: 'bg-slate-400',
-    accent: 'bg-sky-500 animate-pulse',
+    accent: 'bg-[#B84A24] animate-pulse',
     success: 'bg-emerald-500 animate-pulse',
     warning: 'bg-amber-500',
     outline: 'bg-slate-400',
-    glass: 'bg-sky-500',
+    glass: 'bg-[#B84A24]',
   };
 
   return (

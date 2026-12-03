@@ -18,19 +18,19 @@ export const ContactSection: React.FC = () => {
   };
 
   return (
-    <section className="py-20 md:py-28 px-4 sm:px-6 lg:px-8 bg-white border-t border-slate-200 relative overflow-hidden" id="contact">
+    <section className="py-20 md:py-28 px-4 sm:px-6 lg:px-8 bg-[#FBF9F6] border-t border-slate-200 relative overflow-hidden" id="contact">
       {/* Background soft ambient glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[350px] bg-sky-50/70 rounded-full blur-3xl pointer-events-none -z-10" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[350px] bg-[#FFECE7]/70 rounded-full blur-3xl pointer-events-none -z-10" />
 
       <div className="max-w-4xl mx-auto text-center relative z-10 space-y-7">
         
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-50 border border-sky-200 text-xs font-bold text-sky-700 shadow-xs">
-          <Sparkles className="w-3.5 h-3.5 text-sky-500" />
+        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FFECE7] border border-[#E6E1DA] text-xs font-bold text-[#973311] shadow-xs">
+          <Sparkles className="w-3.5 h-3.5 text-[#B84A24]" />
           <span>LET'S CONNECT</span>
         </div>
 
         <h2 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-slate-900 tracking-tight leading-[1.1]">
-          Let's build something <span className="text-sky-500">meaningful</span>.
+          Let's build something <span className="text-[#B84A24]">meaningful</span>.
         </h2>
 
         <p className="text-base sm:text-lg text-slate-600 max-w-xl mx-auto leading-relaxed font-normal">
@@ -54,7 +54,7 @@ export const ContactSection: React.FC = () => {
             href={PERSONAL_CONFIG.links.linkedin}
             size="lg"
             variant="secondary"
-            leftIcon={<Linkedin className="w-4 h-4 text-sky-600" />}
+            leftIcon={<Linkedin className="w-4 h-4 text-[#B84A24]" />}
           >
             LinkedIn
           </Button>
@@ -76,7 +76,7 @@ export const ContactSection: React.FC = () => {
             <span className="text-slate-900 font-bold tracking-tight">{emailRaw}</span>
             <button
               onClick={handleCopyEmail}
-              className="p-1.5 rounded-lg bg-white hover:bg-sky-50 text-slate-600 hover:text-sky-600 transition-colors border border-slate-200"
+              className="p-1.5 rounded-lg bg-[#FBF9F6] hover:bg-[#FFECE7] text-slate-600 hover:text-[#B84A24] transition-colors border border-slate-200"
               title="Copy email to clipboard"
             >
               {copied ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Copy className="w-3.5 h-3.5" />}

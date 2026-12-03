@@ -75,11 +75,11 @@ export const EditProfileModal: React.FC = () => {
         if (e.target === e.currentTarget) closeEditModal();
       }}
     >
-      <div className="relative w-full max-w-3xl max-h-[90vh] bg-white rounded-2xl border border-slate-200 shadow-2xl flex flex-col overflow-hidden animate-slide-up">
+      <div className="relative w-full max-w-3xl max-h-[90vh] bg-[#FBF9F6] rounded-2xl border border-slate-200 shadow-2xl flex flex-col overflow-hidden animate-slide-up">
         {/* Header */}
         <div className="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50">
           <div className="flex items-center gap-3">
-            <div className="w-8 h-8 rounded-lg bg-sky-500 text-white flex items-center justify-center font-bold text-sm">
+            <div className="w-8 h-8 rounded-lg bg-[#B84A24] text-white flex items-center justify-center font-bold text-sm">
               RK
             </div>
             <div>
@@ -112,7 +112,7 @@ export const EditProfileModal: React.FC = () => {
         </div>
 
         {/* Tab Navigation */}
-        <div className="flex border-b border-slate-200 px-6 bg-white gap-2 overflow-x-auto">
+        <div className="flex border-b border-slate-200 px-6 bg-[#FBF9F6] gap-2 overflow-x-auto">
           {[
             { id: 'general', label: 'Profile & Bio' },
             { id: 'projects', label: `Projects (${formData.projects.length})` },
@@ -124,7 +124,7 @@ export const EditProfileModal: React.FC = () => {
               onClick={() => setActiveTab(tab.id as any)}
               className={`py-3 px-3 text-sm font-semibold border-b-2 whitespace-nowrap transition-colors ${
                 activeTab === tab.id
-                  ? 'border-sky-500 text-sky-600'
+                  ? 'border-[#B84A24] text-[#B84A24]'
                   : 'border-transparent text-slate-500 hover:text-slate-900'
               }`}
             >
@@ -154,7 +154,7 @@ export const EditProfileModal: React.FC = () => {
                     type="text"
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    className="w-full px-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:border-sky-500 focus:outline-none text-slate-900 font-medium"
+                    className="w-full px-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:border-[#B84A24] focus:outline-none text-slate-900 font-medium"
                     required
                   />
                 </div>
@@ -166,7 +166,7 @@ export const EditProfileModal: React.FC = () => {
                     type="text"
                     value={formData.role}
                     onChange={(e) => setFormData({ ...formData, role: e.target.value })}
-                    className="w-full px-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:border-sky-500 focus:outline-none text-slate-900 font-medium"
+                    className="w-full px-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:border-[#B84A24] focus:outline-none text-slate-900 font-medium"
                     required
                   />
                 </div>
@@ -180,7 +180,7 @@ export const EditProfileModal: React.FC = () => {
                   type="text"
                   value={formData.tagline}
                   onChange={(e) => setFormData({ ...formData, tagline: e.target.value })}
-                  className="w-full px-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:border-sky-500 focus:outline-none text-slate-900 font-medium"
+                  className="w-full px-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:border-[#B84A24] focus:outline-none text-slate-900 font-medium"
                 />
               </div>
 
@@ -192,7 +192,7 @@ export const EditProfileModal: React.FC = () => {
                   rows={3}
                   value={formData.supportingCopy}
                   onChange={(e) => setFormData({ ...formData, supportingCopy: e.target.value })}
-                  className="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:border-sky-500 focus:outline-none text-slate-900 leading-relaxed"
+                  className="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:border-[#B84A24] focus:outline-none text-slate-900 leading-relaxed"
                   required
                 />
               </div>
@@ -209,7 +209,7 @@ export const EditProfileModal: React.FC = () => {
                 <button
                   type="button"
                   onClick={addNewProject}
-                  className="px-3.5 py-2 text-xs font-semibold text-white bg-sky-500 hover:bg-sky-600 rounded-xl flex items-center gap-1.5 shadow-xs transition-colors"
+                  className="px-3.5 py-2 text-xs font-semibold text-white bg-[#B84A24] hover:bg-[#B84A24] rounded-xl flex items-center gap-1.5 shadow-xs transition-colors"
                 >
                   <Plus className="w-3.5 h-3.5" />
                   <span>Add Project</span>
@@ -219,7 +219,7 @@ export const EditProfileModal: React.FC = () => {
               {formData.projects.map((proj, index) => (
                 <div key={proj.id || index} className="p-4 rounded-xl border border-slate-200 bg-slate-50/60 space-y-3">
                   <div className="flex items-center justify-between gap-2">
-                    <span className="text-xs font-bold uppercase tracking-wider text-sky-600">
+                    <span className="text-xs font-bold uppercase tracking-wider text-[#B84A24]">
                       Project #{index + 1}
                     </span>
                     <button
@@ -239,7 +239,7 @@ export const EditProfileModal: React.FC = () => {
                         type="text"
                         value={proj.title}
                         onChange={(e) => updateProject(index, 'title', e.target.value)}
-                        className="w-full px-3 py-1.5 bg-white border border-slate-200 rounded-lg text-sm text-slate-900 font-semibold"
+                        className="w-full px-3 py-1.5 bg-[#FBF9F6] border border-slate-200 rounded-lg text-sm text-slate-900 font-semibold"
                       />
                     </div>
                     <div>
@@ -248,7 +248,7 @@ export const EditProfileModal: React.FC = () => {
                         type="text"
                         value={proj.category}
                         onChange={(e) => updateProject(index, 'category', e.target.value)}
-                        className="w-full px-3 py-1.5 bg-white border border-slate-200 rounded-lg text-sm text-slate-900"
+                        className="w-full px-3 py-1.5 bg-[#FBF9F6] border border-slate-200 rounded-lg text-sm text-slate-900"
                       />
                     </div>
                   </div>
@@ -259,7 +259,7 @@ export const EditProfileModal: React.FC = () => {
                       type="text"
                       value={proj.tagline}
                       onChange={(e) => updateProject(index, 'tagline', e.target.value)}
-                      className="w-full px-3 py-1.5 bg-white border border-slate-200 rounded-lg text-sm text-slate-900"
+                      className="w-full px-3 py-1.5 bg-[#FBF9F6] border border-slate-200 rounded-lg text-sm text-slate-900"
                     />
                   </div>
 
@@ -269,7 +269,7 @@ export const EditProfileModal: React.FC = () => {
                       rows={2}
                       value={proj.shortDescription}
                       onChange={(e) => updateProject(index, 'shortDescription', e.target.value)}
-                      className="w-full px-3 py-1.5 bg-white border border-slate-200 rounded-lg text-sm text-slate-900"
+                      className="w-full px-3 py-1.5 bg-[#FBF9F6] border border-slate-200 rounded-lg text-sm text-slate-900"
                     />
                   </div>
 
@@ -280,7 +280,7 @@ export const EditProfileModal: React.FC = () => {
                         type="text"
                         value={proj.impact}
                         onChange={(e) => updateProject(index, 'impact', e.target.value)}
-                        className="w-full px-3 py-1.5 bg-white border border-slate-200 rounded-lg text-sm text-sky-700 font-medium"
+                        className="w-full px-3 py-1.5 bg-[#FBF9F6] border border-slate-200 rounded-lg text-sm text-[#973311] font-medium"
                       />
                     </div>
                     <div>
@@ -289,7 +289,7 @@ export const EditProfileModal: React.FC = () => {
                         type="text"
                         value={proj.githubUrl}
                         onChange={(e) => updateProject(index, 'githubUrl', e.target.value)}
-                        className="w-full px-3 py-1.5 bg-white border border-slate-200 rounded-lg text-sm font-mono text-slate-600"
+                        className="w-full px-3 py-1.5 bg-[#FBF9F6] border border-slate-200 rounded-lg text-sm font-mono text-slate-600"
                       />
                     </div>
                   </div>
@@ -360,7 +360,7 @@ export const EditProfileModal: React.FC = () => {
               </button>
               <button
                 type="submit"
-                className="px-5 py-2.5 text-sm font-semibold text-white bg-sky-500 hover:bg-sky-600 active:scale-[0.98] rounded-xl shadow-xs transition-all flex items-center gap-2"
+                className="px-5 py-2.5 text-sm font-semibold text-white bg-[#B84A24] hover:bg-[#B84A24] active:scale-[0.98] rounded-xl shadow-xs transition-all flex items-center gap-2"
               >
                 <Save className="w-4 h-4" />
                 <span>Save Changes</span>

@@ -32,24 +32,24 @@ export const HowIBuild: React.FC = () => {
                 className={cn(
                   'p-6 rounded-2xl border transition-all duration-200 cursor-pointer flex flex-col justify-between group shadow-card',
                   isSelected
-                    ? 'bg-white border-sky-400 shadow-card-hover scale-[1.01]'
-                    : 'bg-white border-slate-200 hover:border-sky-300 hover:bg-sky-50/30'
+                    ? 'bg-[#FBF9F6] border-[#D96B43] shadow-card-hover scale-[1.01]'
+                    : 'bg-[#FBF9F6] border-slate-200 hover:border-[#D96B43] hover:bg-[#FFECE7]/30'
                 )}
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
-                    <span className="text-xs font-bold text-sky-700 bg-sky-50 px-3 py-1 rounded-md border border-sky-200">
+                    <span className="text-xs font-bold text-[#973311] bg-[#FFECE7] px-3 py-1 rounded-md border border-[#E6E1DA]">
                       STAGE {stage.step}
                     </span>
-                    <div className="p-2 rounded-xl bg-slate-50 border border-slate-200 group-hover:border-sky-300 transition-colors">
-                      <Icon className="w-4 h-4 text-sky-600" />
+                    <div className="p-2 rounded-xl bg-slate-50 border border-slate-200 group-hover:border-[#D96B43] transition-colors">
+                      <Icon className="w-4 h-4 text-[#B84A24]" />
                     </div>
                   </div>
 
                   <h3 className="text-xl font-bold text-slate-900 tracking-tight mb-1">
                     {stage.name}
                   </h3>
-                  <p className="text-sm font-semibold text-sky-600 mb-3">
+                  <p className="text-sm font-semibold text-[#B84A24] mb-3">
                     {stage.tagline}
                   </p>
 
@@ -63,7 +63,7 @@ export const HowIBuild: React.FC = () => {
                   <ArrowRight
                     className={cn(
                       'w-3.5 h-3.5 shrink-0 transition-transform',
-                      isSelected ? 'text-sky-600 translate-x-0.5' : 'opacity-40 group-hover:opacity-100 group-hover:text-sky-600'
+                      isSelected ? 'text-[#B84A24] translate-x-0.5' : 'opacity-40 group-hover:opacity-100 group-hover:text-[#B84A24]'
                     )}
                   />
                 </div>

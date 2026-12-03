@@ -26,13 +26,13 @@ export const AboutPreview: React.FC = () => {
           
           {/* Left Column: Story & Philosophy */}
           <div className="lg:col-span-7 space-y-6">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-sky-50 border border-sky-200 text-xs font-bold text-sky-700">
-              <Sparkles className="w-3.5 h-3.5 text-sky-500" />
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#FFECE7] border border-[#E6E1DA] text-xs font-bold text-[#973311]">
+              <Sparkles className="w-3.5 h-3.5 text-[#B84A24]" />
               <span>ABOUT B. RAMKUMAR</span>
             </div>
 
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
-              Building at the intersection of <span className="text-sky-500">AI</span>, <span className="text-sky-500">Product</span> & <span className="text-sky-500">Software</span>.
+              Building at the intersection of <span className="text-[#B84A24]">AI</span>, <span className="text-[#B84A24]">Product</span> & <span className="text-[#B84A24]">Software</span>.
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
@@ -45,10 +45,10 @@ export const AboutPreview: React.FC = () => {
                 return (
                   <div
                     key={item.title}
-                    className="p-3.5 rounded-xl bg-white border border-slate-200/90 shadow-xs hover:border-sky-300 transition-colors"
+                    className="p-3.5 rounded-xl bg-[#FBF9F6] border border-slate-200/90 shadow-xs hover:border-[#D96B43] transition-colors"
                   >
                     <div className="flex items-center gap-2 mb-1">
-                      <div className="p-1 rounded bg-sky-50 text-sky-600">
+                      <div className="p-1 rounded bg-[#FFECE7] text-[#B84A24]">
                         <Icon className="w-3.5 h-3.5" />
                       </div>
                       <span className="text-xs font-bold text-slate-900">{item.title}</span>
@@ -73,15 +73,15 @@ export const AboutPreview: React.FC = () => {
 
           {/* Right Column: Focus & Learning Matrix */}
           <div className="lg:col-span-5">
-            <div className="p-6 sm:p-8 rounded-2xl bg-white border border-slate-200 shadow-card space-y-6">
+            <div className="p-6 sm:p-8 rounded-2xl bg-[#FBF9F6] border border-slate-200 shadow-card space-y-6">
               <div className="flex items-center justify-between pb-4 border-b border-slate-200">
                 <div className="flex items-center gap-2">
-                  <div className="w-2.5 h-2.5 rounded-full bg-sky-500 animate-pulse" />
+                  <div className="w-2.5 h-2.5 rounded-full bg-[#B84A24] animate-pulse" />
                   <h3 className="text-xs font-bold text-slate-900 uppercase tracking-wider">
                     Core Technical & Product Focus
                   </h3>
                 </div>
-                <span className="text-xs font-semibold text-sky-700 bg-sky-50 px-2.5 py-0.5 rounded-full border border-sky-200">
+                <span className="text-xs font-semibold text-[#973311] bg-[#FFECE7] px-2.5 py-0.5 rounded-full border border-[#E6E1DA]">
                   Undergrad Focus
                 </span>
               </div>
@@ -96,12 +96,12 @@ export const AboutPreview: React.FC = () => {
                       <span className="font-bold text-slate-900 block mb-0.5">{area.label}</span>
                       <span className="text-slate-500 font-normal">{area.detail}</span>
                     </div>
-                    <span className="text-xs font-bold text-sky-600 shrink-0 mt-0.5">0{i + 1}</span>
+                    <span className="text-xs font-bold text-[#B84A24] shrink-0 mt-0.5">0{i + 1}</span>
                   </div>
                 ))}
               </div>
 
-              <div className="p-4 rounded-xl bg-sky-50/70 border border-sky-200 text-xs text-sky-900 leading-relaxed font-medium">
+              <div className="p-4 rounded-xl bg-[#FFECE7]/70 border border-[#E6E1DA] text-xs text-sky-900 leading-relaxed font-medium">
                 "I am an undergraduate builder who loves decomposing hard problems, validating product ideas with real users, and writing production-grade code."
               </div>
             </div>

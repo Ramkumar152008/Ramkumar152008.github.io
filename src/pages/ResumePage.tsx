@@ -124,10 +124,10 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
         {/* ========================================================================= */}
         {/* INTERACTIVE CONTROLS TOOLBAR (Hidden during window.print())               */}
         {/* ========================================================================= */}
-        <div className="no-print p-5 sm:p-6 rounded-2xl bg-white border border-slate-200 shadow-card flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div className="no-print p-5 sm:p-6 rounded-2xl bg-[#FBF9F6] border border-slate-200 shadow-card flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="space-y-1">
             <div className="flex items-center gap-2">
-              <span className="text-xs font-bold text-sky-700 bg-sky-50 px-2.5 py-0.5 rounded-md border border-sky-200 uppercase tracking-wider">
+              <span className="text-xs font-bold text-[#973311] bg-[#FFECE7] px-2.5 py-0.5 rounded-md border border-[#E6E1DA] uppercase tracking-wider">
                 CURRICULUM VITAE
               </span>
               <span className="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md border border-emerald-200 flex items-center gap-1">
@@ -150,7 +150,7 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
                 onClick={() => setViewMode('modern')}
                 className={`px-3 py-1.5 rounded-lg transition-all flex items-center gap-1.5 ${
                   viewMode === 'modern'
-                    ? 'bg-white text-sky-700 font-bold shadow-xs'
+                    ? 'bg-[#FBF9F6] text-[#973311] font-bold shadow-xs'
                     : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
@@ -161,7 +161,7 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
                 onClick={() => setViewMode('ats')}
                 className={`px-3 py-1.5 rounded-lg transition-all flex items-center gap-1.5 ${
                   viewMode === 'ats'
-                    ? 'bg-white text-slate-900 font-bold shadow-xs'
+                    ? 'bg-[#FBF9F6] text-slate-900 font-bold shadow-xs'
                     : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
@@ -174,7 +174,7 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
             <a
               href={PERSONAL_CONFIG.links.resumePdfUrl}
               download={PERSONAL_CONFIG.links.resumeDownloadName}
-              className="inline-flex items-center justify-center font-medium transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 rounded-xl tracking-tight select-none cursor-pointer text-sm px-4.5 py-2.5 gap-2 bg-sky-500 text-white hover:bg-sky-600 active:bg-sky-700 shadow-sm transition-colors"
+              className="inline-flex items-center justify-center font-medium transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B84A24] rounded-xl tracking-tight select-none cursor-pointer text-sm px-4.5 py-2.5 gap-2 bg-[#B84A24] text-white hover:bg-[#B84A24] active:bg-[#973311] shadow-sm transition-colors"
             >
               <Download className="w-4 h-4" />
               <span>Download PDF</span>
@@ -193,7 +193,7 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
             {/* Copy Markdown Resume */}
             <button
               onClick={handleCopyMarkdown}
-              className="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs font-medium text-slate-700 hover:text-sky-600 hover:border-sky-300 hover:bg-sky-50/50 shadow-xs transition-colors flex items-center gap-1.5"
+              className="px-3.5 py-2 rounded-xl bg-[#FBF9F6] border border-slate-200 text-xs font-medium text-slate-700 hover:text-[#B84A24] hover:border-[#D96B43] hover:bg-[#FFECE7]/50 shadow-xs transition-colors flex items-center gap-1.5"
               title="Copy plain markdown text for online job applications"
             >
               {copied ? (
@@ -214,7 +214,7 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
         {/* ========================================================================= */}
         {/* EXACT STRUCTURED RESUME DOCUMENT VIEW                                     */}
         {/* ========================================================================= */}
-        <div className={`resume-paper bg-white border border-slate-200 rounded-3xl shadow-card transition-all ${
+        <div className={`resume-paper bg-[#FBF9F6] border border-slate-200 rounded-3xl shadow-card transition-all ${
           viewMode === 'modern' ? 'p-6 sm:p-12 space-y-7' : 'p-6 sm:p-10 space-y-6'
         }`}>
           
@@ -234,7 +234,7 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
                   AI Product Builder · Product Engineer · 2nd Year CSE Student
                 </p>
 
-                <p className="text-xs sm:text-sm font-medium text-sky-700">
+                <p className="text-xs sm:text-sm font-medium text-[#973311]">
                   AI × Product × Software
                 </p>
 
@@ -243,16 +243,16 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
                   <span className="flex items-center gap-1">
                     <Github className="w-3.5 h-3.5 text-slate-700" />
                     <span className="font-semibold text-slate-800">GitHub:</span>
-                    <a href={githubUrl} target="_blank" rel="noopener noreferrer" className="text-sky-600 hover:underline font-medium">
+                    <a href={githubUrl} target="_blank" rel="noopener noreferrer" className="text-[#B84A24] hover:underline font-medium">
                       {githubDisplay}
                     </a>
                   </span>
                   <span className="text-slate-300">|</span>
 
                   <span className="flex items-center gap-1">
-                    <Linkedin className="w-3.5 h-3.5 text-sky-600" />
+                    <Linkedin className="w-3.5 h-3.5 text-[#B84A24]" />
                     <span className="font-semibold text-slate-800">LinkedIn:</span>
-                    <a href={linkedinUrl} target="_blank" rel="noopener noreferrer" className="text-sky-600 hover:underline font-medium">
+                    <a href={linkedinUrl} target="_blank" rel="noopener noreferrer" className="text-[#B84A24] hover:underline font-medium">
                       {linkedinDisplay}
                     </a>
                   </span>
@@ -261,7 +261,7 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
                   <span className="flex items-center gap-1">
                     <Mail className="w-3.5 h-3.5 text-red-500" />
                     <span className="font-semibold text-slate-800">Email:</span>
-                    <a href={emailHref} className="text-sky-600 hover:underline font-medium">
+                    <a href={emailHref} className="text-[#B84A24] hover:underline font-medium">
                       {emailRaw}
                     </a>
                   </span>
@@ -289,7 +289,7 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
           {/* ----------------------------------------------------------------------- */}
           <section className="space-y-2 break-inside-avoid">
             <h2 className="text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 flex items-center gap-1.5">
-              <Sparkles className="w-3.5 h-3.5 text-sky-600" />
+              <Sparkles className="w-3.5 h-3.5 text-[#B84A24]" />
               <span>PROFESSIONAL SUMMARY</span>
             </h2>
             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal">
@@ -302,7 +302,7 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
           {/* ----------------------------------------------------------------------- */}
           <section className="space-y-2.5 break-inside-avoid">
             <h2 className="text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 flex items-center gap-1.5">
-              <Briefcase className="w-3.5 h-3.5 text-sky-600" />
+              <Briefcase className="w-3.5 h-3.5 text-[#B84A24]" />
               <span>EXPERIENCE</span>
             </h2>
 
@@ -329,7 +329,7 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
           {/* ----------------------------------------------------------------------- */}
           <section className="space-y-2 break-inside-avoid">
             <h2 className="text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 flex items-center gap-1.5">
-              <GraduationCap className="w-3.5 h-3.5 text-sky-600" />
+              <GraduationCap className="w-3.5 h-3.5 text-[#B84A24]" />
               <span>EDUCATION</span>
             </h2>
 
@@ -347,7 +347,7 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
           {/* ----------------------------------------------------------------------- */}
           <section className="space-y-2 break-inside-avoid">
             <h2 className="text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 flex items-center gap-1.5">
-              <Code2 className="w-3.5 h-3.5 text-sky-600" />
+              <Code2 className="w-3.5 h-3.5 text-[#B84A24]" />
               <span>TECHNICAL & PRODUCT SKILLS</span>
             </h2>
 
@@ -364,14 +364,14 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
           {/* ----------------------------------------------------------------------- */}
           <section className="space-y-2 break-inside-avoid">
             <h2 className="text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 flex items-center gap-1.5">
-              <BookOpen className="w-3.5 h-3.5 text-sky-600" />
+              <BookOpen className="w-3.5 h-3.5 text-[#B84A24]" />
               <span>PRODUCT MANAGEMENT LEARNING</span>
             </h2>
 
             <div className="space-y-1">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between text-xs sm:text-sm gap-1">
                 <span className="font-bold text-slate-900">AI Product Manager Course — Product Space</span>
-                <span className="text-xs font-semibold text-sky-700 bg-sky-50 px-2 py-0.5 rounded border border-sky-200 w-fit">Active</span>
+                <span className="text-xs font-semibold text-[#973311] bg-[#FFECE7] px-2 py-0.5 rounded border border-[#E6E1DA] w-fit">Active</span>
               </div>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 Developing practical knowledge of product discovery, problem framing, user needs, AI product concepts, prioritization, and product development workflows.
@@ -384,7 +384,7 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
           {/* ----------------------------------------------------------------------- */}
           <section className="space-y-3 break-inside-avoid">
             <h2 className="text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 flex items-center gap-1.5">
-              <Layers className="w-3.5 h-3.5 text-sky-600" />
+              <Layers className="w-3.5 h-3.5 text-[#B84A24]" />
               <span>SELECTED PROJECTS</span>
             </h2>
 
@@ -395,11 +395,11 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
                   e-PRAMAAN · AI / Product / Software
                 </span>
                 <div className="flex items-center gap-2 text-xs no-print">
-                  <a href={githubUrl + "/e-PRAMAAN"} target="_blank" rel="noopener noreferrer" className="text-sky-600 hover:underline font-medium">
+                  <a href={githubUrl + "/e-PRAMAAN"} target="_blank" rel="noopener noreferrer" className="text-[#B84A24] hover:underline font-medium">
                     GitHub Repo
                   </a>
                   <span>·</span>
-                  <a href="https://ramkumar152008.github.io/e-PRAMAAN/" target="_blank" rel="noopener noreferrer" className="text-sky-600 hover:underline font-medium">
+                  <a href="https://ramkumar152008.github.io/e-PRAMAAN/" target="_blank" rel="noopener noreferrer" className="text-[#B84A24] hover:underline font-medium">
                     Live Demo
                   </a>
                 </div>
@@ -418,7 +418,7 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
                 <span className="font-bold text-xs sm:text-sm text-slate-900">
                   PayPilot · AI / Commerce / Software
                 </span>
-                <a href="/projects/paypilot" className="text-xs text-sky-600 hover:underline font-medium no-print">
+                <a href="/projects/paypilot" className="text-xs text-[#B84A24] hover:underline font-medium no-print">
                   Case Study
                 </a>
               </div>
@@ -436,7 +436,7 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
           {/* ----------------------------------------------------------------------- */}
           <section className="space-y-1.5 break-inside-avoid">
             <h2 className="text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 flex items-center gap-1.5">
-              <Award className="w-3.5 h-3.5 text-sky-600" />
+              <Award className="w-3.5 h-3.5 text-[#B84A24]" />
               <span>RELEVANT COURSEWORK</span>
             </h2>
             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
@@ -449,7 +449,7 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
           {/* ----------------------------------------------------------------------- */}
           <section className="space-y-1.5 break-inside-avoid">
             <h2 className="text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 flex items-center gap-1.5">
-              <Sparkles className="w-3.5 h-3.5 text-sky-600" />
+              <Sparkles className="w-3.5 h-3.5 text-[#B84A24]" />
               <span>CORE STRENGTHS</span>
             </h2>
             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
@@ -462,23 +462,23 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
           {/* ----------------------------------------------------------------------- */}
           <section className="space-y-2 pt-2 border-t border-slate-200 break-inside-avoid">
             <h2 className="text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-900 flex items-center gap-1.5">
-              <Globe className="w-3.5 h-3.5 text-sky-600" />
+              <Globe className="w-3.5 h-3.5 text-[#B84A24]" />
               <span>LINKS</span>
             </h2>
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs text-slate-600">
               <span className="flex items-center gap-1">
                 <Github className="w-3.5 h-3.5 text-slate-700" />
                 <span className="font-semibold text-slate-800">GitHub:</span>
-                <a href={githubUrl} target="_blank" rel="noopener noreferrer" className="text-sky-600 hover:underline font-medium">
+                <a href={githubUrl} target="_blank" rel="noopener noreferrer" className="text-[#B84A24] hover:underline font-medium">
                   {githubDisplay}
                 </a>
               </span>
               <span className="text-slate-300">|</span>
 
               <span className="flex items-center gap-1">
-                <Linkedin className="w-3.5 h-3.5 text-sky-600" />
+                <Linkedin className="w-3.5 h-3.5 text-[#B84A24]" />
                 <span className="font-semibold text-slate-800">LinkedIn:</span>
-                <a href={linkedinUrl} target="_blank" rel="noopener noreferrer" className="text-sky-600 hover:underline font-medium">
+                <a href={linkedinUrl} target="_blank" rel="noopener noreferrer" className="text-[#B84A24] hover:underline font-medium">
                   {linkedinDisplay}
                 </a>
               </span>
@@ -487,7 +487,7 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
               <span className="flex items-center gap-1">
                 <Globe className="w-3.5 h-3.5 text-emerald-600" />
                 <span className="font-semibold text-slate-800">Portfolio:</span>
-                <a href={portfolioUrl} target="_blank" rel="noopener noreferrer" className="text-sky-600 hover:underline font-medium">
+                <a href={portfolioUrl} target="_blank" rel="noopener noreferrer" className="text-[#B84A24] hover:underline font-medium">
                   {portfolioDisplay}
                 </a>
               </span>
@@ -496,7 +496,7 @@ GitHub: ${githubUrl} | LinkedIn: ${linkedinUrl} | Portfolio: ${portfolioUrl} | E
               <span className="flex items-center gap-1">
                 <Mail className="w-3.5 h-3.5 text-red-500" />
                 <span className="font-semibold text-slate-800">Email:</span>
-                <a href={emailHref} className="text-sky-600 hover:underline font-medium">
+                <a href={emailHref} className="text-[#B84A24] hover:underline font-medium">
                   {emailRaw}
                 </a>
               </span>

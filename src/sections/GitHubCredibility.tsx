@@ -5,12 +5,12 @@ import { Button } from '../components/ui/Button';
 
 export const GitHubCredibility: React.FC = () => {
   return (
-    <section className="py-12 md:py-16 px-4 sm:px-6 lg:px-8 bg-white relative">
+    <section className="py-12 md:py-16 px-4 sm:px-6 lg:px-8 bg-[#FBF9F6] relative">
       <div className="max-w-7xl mx-auto">
         <div className="p-8 sm:p-10 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-card">
           <div className="space-y-2 max-w-2xl">
-            <div className="flex items-center gap-2 text-xs font-bold text-sky-700">
-              <Github className="w-4 h-4 text-sky-500" />
+            <div className="flex items-center gap-2 text-xs font-bold text-[#973311]">
+              <Github className="w-4 h-4 text-[#B84A24]" />
               <span>EVIDENCE & OPEN SOURCE</span>
             </div>
             <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">

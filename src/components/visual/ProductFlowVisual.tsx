@@ -19,11 +19,11 @@ export const ProductFlowVisual: React.FC<ProductFlowVisualProps> = ({ steps, cla
       {steps.map((item, idx) => (
         <div
           key={item.step}
-          className="p-5 rounded-2xl bg-white border border-slate-200 flex flex-col justify-between hover:border-sky-300 hover:shadow-card-hover transition-all shadow-card relative"
+          className="p-5 rounded-2xl bg-[#FBF9F6] border border-slate-200 flex flex-col justify-between hover:border-[#D96B43] hover:shadow-card-hover transition-all shadow-card relative"
         >
           <div>
             <div className="flex items-center justify-between mb-3">
-              <span className="px-2.5 py-1 rounded-md text-xs font-bold text-sky-700 bg-sky-50 border border-sky-200">
+              <span className="px-2.5 py-1 rounded-md text-xs font-bold text-[#973311] bg-[#FFECE7] border border-[#E6E1DA]">
                 {item.step}
               </span>
               {idx < steps.length - 1 && (

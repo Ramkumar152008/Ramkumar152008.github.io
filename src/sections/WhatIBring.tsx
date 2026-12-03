@@ -8,7 +8,7 @@ export const WhatIBring: React.FC = () => {
   const icons = [Lightbulb, Bot, Code, RefreshCw];
 
   return (
-    <section className="py-16 md:py-24 px-4 sm:px-6 lg:px-8 bg-white relative">
+    <section className="py-16 md:py-24 px-4 sm:px-6 lg:px-8 bg-[#FBF9F6] relative">
       <div className="max-w-7xl mx-auto">
         <SectionHeading
           eyebrow="TEAM VALUE"
@@ -22,15 +22,15 @@ export const WhatIBring: React.FC = () => {
             return (
               <div
                 key={card.number}
-                className="p-6 sm:p-8 rounded-2xl bg-white border border-slate-200 hover:border-sky-300 hover:shadow-card-hover transition-all duration-200 shadow-card flex flex-col justify-between group"
+                className="p-6 sm:p-8 rounded-2xl bg-[#FBF9F6] border border-slate-200 hover:border-[#D96B43] hover:shadow-card-hover transition-all duration-200 shadow-card flex flex-col justify-between group"
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
-                    <span className="text-xs font-bold text-sky-700 bg-sky-50 px-3 py-1 rounded-md border border-sky-200">
+                    <span className="text-xs font-bold text-[#973311] bg-[#FFECE7] px-3 py-1 rounded-md border border-[#E6E1DA]">
                       {card.number}
                     </span>
-                    <div className="p-2 rounded-xl bg-slate-50 border border-slate-200 group-hover:border-sky-300 transition-colors">
-                      <Icon className="w-4 h-4 text-sky-600" />
+                    <div className="p-2 rounded-xl bg-slate-50 border border-slate-200 group-hover:border-[#D96B43] transition-colors">
+                      <Icon className="w-4 h-4 text-[#B84A24]" />
                     </div>
                   </div>
 
@@ -38,7 +38,7 @@ export const WhatIBring: React.FC = () => {
                     {card.title}
                   </h3>
 
-                  <blockquote className="text-sm sm:text-base font-semibold text-sky-700 italic border-l-3 border-sky-400 pl-3.5 py-0.5 my-3 bg-sky-50/40 rounded-r-lg">
+                  <blockquote className="text-sm sm:text-base font-semibold text-[#973311] italic border-l-3 border-[#D96B43] pl-3.5 py-0.5 my-3 bg-[#FFECE7]/40 rounded-r-lg">
                     "{card.quote}"
                   </blockquote>
 

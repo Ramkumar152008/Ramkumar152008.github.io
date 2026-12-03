@@ -23,7 +23,7 @@ export const Button: React.FC<ButtonProps> = ({
   ...props
 }) => {
   const baseStyles =
-    'inline-flex items-center justify-center font-medium transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 focus-visible:ring-offset-2 focus-visible:ring-offset-white disabled:opacity-50 disabled:pointer-events-none rounded-xl tracking-tight select-none cursor-pointer';
+    'inline-flex items-center justify-center font-medium transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B84A24] focus-visible:ring-offset-2 focus-visible:ring-offset-white disabled:opacity-50 disabled:pointer-events-none rounded-xl tracking-tight select-none cursor-pointer';
 
   const sizeStyles = {
     sm: 'text-xs px-3.5 py-1.5 gap-1.5 font-medium',
@@ -33,13 +33,13 @@ export const Button: React.FC<ButtonProps> = ({
 
   const variantStyles = {
     primary:
-      'bg-sky-500 text-white hover:bg-sky-600 active:bg-sky-700 shadow-sm hover:shadow transition-colors',
+      'bg-[#B84A24] text-white hover:bg-[#B84A24] active:bg-[#973311] shadow-sm hover:shadow transition-colors',
     glow:
-      'bg-sky-500 text-white hover:bg-sky-600 active:bg-sky-700 shadow-sm hover:shadow transition-colors',
+      'bg-[#B84A24] text-white hover:bg-[#B84A24] active:bg-[#973311] shadow-sm hover:shadow transition-colors',
     secondary:
-      'bg-white text-sky-700 border border-sky-200 hover:bg-sky-50/80 hover:border-sky-300 shadow-sm transition-colors',
+      'bg-[#FBF9F6] text-[#973311] border border-[#E6E1DA] hover:bg-[#FFECE7]/80 hover:border-[#D96B43] shadow-sm transition-colors',
     outline:
-      'bg-white text-slate-800 border border-slate-200 hover:border-sky-400 hover:text-sky-600 hover:bg-slate-50/60 shadow-sm transition-colors',
+      'bg-[#FBF9F6] text-slate-800 border border-slate-200 hover:border-[#D96B43] hover:text-[#B84A24] hover:bg-slate-50/60 shadow-sm transition-colors',
     ghost:
       'bg-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-100/70 transition-colors',
   };

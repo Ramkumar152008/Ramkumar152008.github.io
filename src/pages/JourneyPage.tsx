@@ -37,8 +37,8 @@ export const JourneyPage: React.FC = () => {
               className={cn(
                 'px-4 py-1.5 rounded-full text-xs font-semibold transition-all shrink-0 border',
                 selectedCategory === cat
-                  ? 'bg-sky-500 text-white border-sky-500 shadow-sm'
-                  : 'bg-white border-slate-200 text-slate-600 hover:text-slate-900 hover:border-slate-300 hover:bg-slate-50'
+                  ? 'bg-[#B84A24] text-white border-[#B84A24] shadow-sm'
+                  : 'bg-[#FBF9F6] border-slate-200 text-slate-600 hover:text-slate-900 hover:border-slate-300 hover:bg-slate-50'
               )}
             >
               {cat}
@@ -58,8 +58,8 @@ export const JourneyPage: React.FC = () => {
                   className={cn(
                     'w-12 h-12 md:w-16 md:h-16 rounded-2xl flex flex-col items-center justify-center font-bold text-xs shrink-0 border shadow-sm relative z-10 transition-transform group-hover:scale-105',
                     isCurrent
-                      ? 'bg-sky-500 text-white border-sky-500 shadow-sky-glow'
-                      : 'bg-white border-slate-200 text-sky-700'
+                      ? 'bg-[#B84A24] text-white border-[#B84A24] shadow-sky-glow'
+                      : 'bg-[#FBF9F6] border-slate-200 text-[#973311]'
                   )}
                 >
                   <span>{milestone.year === 'CURRENT' ? 'NOW' : milestone.year}</span>
@@ -69,9 +69,9 @@ export const JourneyPage: React.FC = () => {
                 </div>
 
                 {/* Content Card */}
-                <div className="flex-1 p-6 rounded-2xl bg-white border border-slate-200 hover:border-sky-300 hover:shadow-card-hover transition-all shadow-card space-y-3">
+                <div className="flex-1 p-6 rounded-2xl bg-[#FBF9F6] border border-slate-200 hover:border-[#D96B43] hover:shadow-card-hover transition-all shadow-card space-y-3">
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="text-xs font-bold text-sky-700 bg-sky-50 px-2.5 py-0.5 rounded-md border border-sky-200">
+                    <span className="text-xs font-bold text-[#973311] bg-[#FFECE7] px-2.5 py-0.5 rounded-md border border-[#E6E1DA]">
                       {milestone.category}
                     </span>
                     <span className="text-xs font-semibold text-slate-400">{milestone.period}</span>
@@ -91,7 +91,7 @@ export const JourneyPage: React.FC = () => {
                         key={i}
                         className="flex items-start gap-2 text-xs text-slate-700 p-2.5 rounded-xl bg-slate-50 border border-slate-200/80"
                       >
-                        <CheckCircle2 className="w-3.5 h-3.5 text-sky-500 shrink-0 mt-0.5" />
+                        <CheckCircle2 className="w-3.5 h-3.5 text-[#B84A24] shrink-0 mt-0.5" />
                         <span>{h}</span>
                       </div>
                     ))}

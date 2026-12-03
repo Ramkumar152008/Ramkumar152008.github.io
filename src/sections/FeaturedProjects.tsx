@@ -9,7 +9,7 @@ export const FeaturedProjects: React.FC = () => {
   const flagshipProjects = PROJECTS_DATA.filter((p) => p.isFlagship);
 
   return (
-    <section id="projects" className="py-16 md:py-24 px-4 sm:px-6 lg:px-8 bg-white relative">
+    <section id="projects" className="py-16 md:py-24 px-4 sm:px-6 lg:px-8 bg-[#FBF9F6] relative">
       <div className="max-w-7xl mx-auto">
         <SectionHeading
           eyebrow="PORTFOLIO HIGHLIGHTS"
@@ -28,14 +28,14 @@ export const FeaturedProjects: React.FC = () => {
             return (
               <div
                 key={project.id}
-                className="rounded-2xl bg-white border border-slate-200 hover:border-sky-300 hover:shadow-card-hover transition-all duration-200 shadow-card p-6 sm:p-8 lg:p-10 relative overflow-hidden group"
+                className="rounded-2xl bg-[#FBF9F6] border border-slate-200 hover:border-[#D96B43] hover:shadow-card-hover transition-all duration-200 shadow-card p-6 sm:p-8 lg:p-10 relative overflow-hidden group"
               >
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start relative z-10">
                   {/* Left Column: Product Information & Story */}
                   <div className="lg:col-span-7 space-y-5">
                     {/* Header Row: Category & Status */}
                     <div className="flex flex-wrap items-center gap-2.5">
-                      <span className="text-xs font-bold text-sky-700 px-3 py-1 rounded-md bg-sky-50 border border-sky-200">
+                      <span className="text-xs font-bold text-[#973311] px-3 py-1 rounded-md bg-[#FFECE7] border border-[#E6E1DA]">
                         FLAGSHIP {project.number}
                       </span>
                       <span className="text-xs font-semibold text-slate-600 px-2.5 py-1 rounded-md bg-slate-100 border border-slate-200">
@@ -52,7 +52,7 @@ export const FeaturedProjects: React.FC = () => {
                       <h3 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight">
                         {project.name}
                       </h3>
-                      <p className="mt-1.5 text-base sm:text-lg font-semibold text-sky-600 leading-snug">
+                      <p className="mt-1.5 text-base sm:text-lg font-semibold text-[#B84A24] leading-snug">
                         {project.tagline}
                       </p>
                     </div>
@@ -69,9 +69,9 @@ export const FeaturedProjects: React.FC = () => {
                         </p>
                       </div>
 
-                      <div className="p-4 rounded-xl bg-sky-50/50 border border-sky-200/80">
-                        <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-sky-800 mb-1">
-                          <Sparkles className="w-3.5 h-3.5 text-sky-600" />
+                      <div className="p-4 rounded-xl bg-[#FFECE7]/50 border border-[#E6E1DA]/80">
+                        <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#973311] mb-1">
+                          <Sparkles className="w-3.5 h-3.5 text-[#B84A24]" />
                           <span>The Solution</span>
                         </div>
                         <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal">
@@ -156,12 +156,12 @@ export const FeaturedProjects: React.FC = () => {
                     <div className="rounded-2xl bg-slate-50 border border-slate-200 p-5 shadow-xs">
                       <div className="flex items-center justify-between pb-3 border-b border-slate-200 mb-4 text-xs">
                         <div className="flex items-center gap-2">
-                          <span className="w-2.5 h-2.5 rounded-full bg-sky-500" />
+                          <span className="w-2.5 h-2.5 rounded-full bg-[#B84A24]" />
                           <span className="text-slate-900 font-bold">
                             {isFirst ? 'e-PRAMAAN Verification Engine' : 'PayPilot Agent Visualizer'}
                           </span>
                         </div>
-                        <span className="text-sky-700 bg-sky-50 border border-sky-200 px-2 py-0.5 rounded text-[11px] font-semibold">
+                        <span className="text-[#973311] bg-[#FFECE7] border border-[#E6E1DA] px-2 py-0.5 rounded text-[11px] font-semibold">
                           Working Prototype
                         </span>
                       </div>
@@ -169,7 +169,7 @@ export const FeaturedProjects: React.FC = () => {
                       {isFirst ? (
                         /* e-PRAMAAN UI Mockup Fragment */
                         <div className="space-y-3 text-xs">
-                          <div className="p-3.5 rounded-xl bg-white border border-slate-200 space-y-2 shadow-xs">
+                          <div className="p-3.5 rounded-xl bg-[#FBF9F6] border border-slate-200 space-y-2 shadow-xs">
                             <div className="flex items-center justify-between text-xs">
                               <span className="text-slate-500">GSTIN Verification</span>
                               <span className="text-emerald-700 font-semibold flex items-center gap-1">
@@ -186,9 +186,9 @@ export const FeaturedProjects: React.FC = () => {
                             </div>
                           </div>
 
-                          <div className="p-3 rounded-xl bg-white border border-slate-200 text-xs text-slate-600 leading-relaxed shadow-xs">
-                            <div className="text-sky-700 font-bold mb-1 flex items-center gap-1">
-                              <FileText className="w-3.5 h-3.5 text-sky-600" />
+                          <div className="p-3 rounded-xl bg-[#FBF9F6] border border-slate-200 text-xs text-slate-600 leading-relaxed shadow-xs">
+                            <div className="text-[#973311] font-bold mb-1 flex items-center gap-1">
+                              <FileText className="w-3.5 h-3.5 text-[#B84A24]" />
                               <span>Audit-Defensible Citation</span>
                             </div>
                             "Extracted from Page 14, Section 3.2 of Bidder Submission Dossier. Bounding coordinates verified."
@@ -197,7 +197,7 @@ export const FeaturedProjects: React.FC = () => {
                       ) : (
                         /* PayPilot UI Mockup Fragment */
                         <div className="space-y-3 text-xs">
-                          <div className="p-3.5 rounded-xl bg-white border border-slate-200 space-y-2 shadow-xs">
+                          <div className="p-3.5 rounded-xl bg-[#FBF9F6] border border-slate-200 space-y-2 shadow-xs">
                             <div className="flex items-center justify-between text-xs">
                               <span className="text-slate-500">Telemetry Status</span>
                               <span className="text-emerald-700 font-semibold flex items-center gap-1">
@@ -206,7 +206,7 @@ export const FeaturedProjects: React.FC = () => {
                             </div>
                             <div className="flex items-center justify-between text-xs">
                               <span className="text-slate-500">Gateway Cascade</span>
-                              <span className="text-sky-700 font-semibold">Dynamic Smart Route</span>
+                              <span className="text-[#973311] font-semibold">Dynamic Smart Route</span>
                             </div>
                             <div className="flex items-center justify-between text-xs">
                               <span className="text-slate-500">Conversion Recovery</span>
@@ -214,9 +214,9 @@ export const FeaturedProjects: React.FC = () => {
                             </div>
                           </div>
 
-                          <div className="p-3 rounded-xl bg-white border border-slate-200 text-xs text-slate-600 leading-relaxed shadow-xs">
-                            <div className="text-sky-700 font-bold mb-1 flex items-center gap-1">
-                              <Bot className="w-3.5 h-3.5 text-sky-600" />
+                          <div className="p-3 rounded-xl bg-[#FBF9F6] border border-slate-200 text-xs text-slate-600 leading-relaxed shadow-xs">
+                            <div className="text-[#973311] font-bold mb-1 flex items-center gap-1">
+                              <Bot className="w-3.5 h-3.5 text-[#B84A24]" />
                               <span>Agent Telemetry Insight</span>
                             </div>
                             "Detected OTP latency spike on Gateway A. Auto-switching low-value transactions to Gateway B."
@@ -231,7 +231,7 @@ export const FeaturedProjects: React.FC = () => {
 
                     <Link
                       to={`/projects/${project.slug}`}
-                      className="inline-flex items-center justify-center gap-1.5 text-xs font-semibold text-sky-600 hover:text-sky-800 py-1.5 transition-colors group/link"
+                      className="inline-flex items-center justify-center gap-1.5 text-xs font-semibold text-[#B84A24] hover:text-[#973311] py-1.5 transition-colors group/link"
                     >
                       <span>Read Deep-Dive Product Case Study</span>
                       <ArrowRight className="w-3.5 h-3.5 group-hover/link:translate-x-0.5 transition-transform" />

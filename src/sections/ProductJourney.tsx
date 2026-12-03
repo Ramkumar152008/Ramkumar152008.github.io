@@ -8,7 +8,7 @@ export const ProductJourney: React.FC = () => {
   const [activeIdx, setActiveIdx] = useState<number>(JOURNEY_DATA.length - 1);
 
   return (
-    <section className="py-16 md:py-24 px-4 sm:px-6 lg:px-8 bg-white relative">
+    <section className="py-16 md:py-24 px-4 sm:px-6 lg:px-8 bg-[#FBF9F6] relative">
       <div className="max-w-7xl mx-auto">
         <SectionHeading
           eyebrow="EVOLUTION"
@@ -30,8 +30,8 @@ export const ProductJourney: React.FC = () => {
                   className={cn(
                     'p-4 rounded-2xl border transition-all duration-150 cursor-pointer flex items-center justify-between shadow-card',
                     isActive
-                      ? 'bg-white border-sky-400 shadow-card-hover'
-                      : 'bg-white border-slate-200 hover:border-slate-300 hover:bg-slate-50/50'
+                      ? 'bg-[#FBF9F6] border-[#D96B43] shadow-card-hover'
+                      : 'bg-[#FBF9F6] border-slate-200 hover:border-slate-300 hover:bg-slate-50/50'
                   )}
                 >
                   <div className="flex items-center gap-3">
@@ -39,9 +39,9 @@ export const ProductJourney: React.FC = () => {
                       className={cn(
                         'w-10 h-10 rounded-xl text-xs font-bold flex items-center justify-center border',
                         isCurrent
-                          ? 'bg-sky-50 border-sky-300 text-sky-700'
+                          ? 'bg-[#FFECE7] border-[#D96B43] text-[#973311]'
                           : isActive
-                          ? 'bg-sky-500 text-white border-sky-500'
+                          ? 'bg-[#B84A24] text-white border-[#B84A24]'
                           : 'bg-slate-50 border-slate-200 text-slate-600'
                       )}
                     >
@@ -59,7 +59,7 @@ export const ProductJourney: React.FC = () => {
                     className={cn(
                       'text-xs px-2.5 py-0.5 rounded-md border font-medium',
                       isActive
-                        ? 'bg-sky-50 text-sky-700 border-sky-200'
+                        ? 'bg-[#FFECE7] text-[#973311] border-[#E6E1DA]'
                         : 'bg-slate-50 text-slate-500 border-slate-200'
                     )}
                   >
@@ -75,10 +75,10 @@ export const ProductJourney: React.FC = () => {
             {(() => {
               const active = JOURNEY_DATA[activeIdx];
               return (
-                <div className="p-6 sm:p-8 rounded-2xl bg-white border border-slate-200 shadow-card relative overflow-hidden">
+                <div className="p-6 sm:p-8 rounded-2xl bg-[#FBF9F6] border border-slate-200 shadow-card relative overflow-hidden">
                   <div className="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-100 mb-6">
-                    <div className="flex items-center gap-2 text-xs font-semibold text-sky-700">
-                      <Calendar className="w-3.5 h-3.5 text-sky-500" />
+                    <div className="flex items-center gap-2 text-xs font-semibold text-[#973311]">
+                      <Calendar className="w-3.5 h-3.5 text-[#B84A24]" />
                       <span>{active.period} · {active.category}</span>
                     </div>
                     <span className="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-md border border-emerald-200">
@@ -103,7 +103,7 @@ export const ProductJourney: React.FC = () => {
                         key={highlight}
                         className="flex items-start gap-2.5 p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-700"
                       >
-                        <CheckCircle2 className="w-4 h-4 text-sky-500 shrink-0 mt-0.5" />
+                        <CheckCircle2 className="w-4 h-4 text-[#B84A24] shrink-0 mt-0.5" />
                         <span className="leading-relaxed">{highlight}</span>
                       </div>
                     ))}

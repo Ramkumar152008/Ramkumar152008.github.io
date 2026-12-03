@@ -45,32 +45,32 @@ export const Footer: React.FC = () => {
             </h4>
             <ul className="space-y-1.5 text-xs sm:text-sm text-slate-600">
               <li>
-                <Link to="/" className="hover:text-sky-600 transition-colors">
+                <Link to="/" className="hover:text-[#B84A24] transition-colors">
                   Home
                 </Link>
               </li>
               <li>
-                <Link to="/about" className="hover:text-sky-600 transition-colors">
+                <Link to="/about" className="hover:text-[#B84A24] transition-colors">
                   About
                 </Link>
               </li>
               <li>
-                <Link to="/work" className="hover:text-sky-600 transition-colors">
+                <Link to="/work" className="hover:text-[#B84A24] transition-colors">
                   Projects & Case Studies
                 </Link>
               </li>
               <li>
-                <Link to="/journey" className="hover:text-sky-600 transition-colors">
+                <Link to="/journey" className="hover:text-[#B84A24] transition-colors">
                   Journey
                 </Link>
               </li>
               <li>
-                <Link to="/resume" className="hover:text-sky-600 transition-colors">
+                <Link to="/resume" className="hover:text-[#B84A24] transition-colors">
                   Resume
                 </Link>
               </li>
               <li>
-                <Link to="/contact" className="hover:text-sky-600 transition-colors">
+                <Link to="/contact" className="hover:text-[#B84A24] transition-colors">
                   Contact
                 </Link>
               </li>
@@ -88,9 +88,9 @@ export const Footer: React.FC = () => {
                   href={PERSONAL_CONFIG.links.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 hover:text-sky-600 transition-colors group"
+                  className="inline-flex items-center gap-2 hover:text-[#B84A24] transition-colors group"
                 >
-                  <Github className="w-4 h-4 text-slate-500 group-hover:text-sky-600" />
+                  <Github className="w-4 h-4 text-slate-500 group-hover:text-[#B84A24]" />
                   <span>GitHub</span>
                   <ArrowUpRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity" />
                 </a>
@@ -100,9 +100,9 @@ export const Footer: React.FC = () => {
                   href={PERSONAL_CONFIG.links.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 hover:text-sky-600 transition-colors group"
+                  className="inline-flex items-center gap-2 hover:text-[#B84A24] transition-colors group"
                 >
-                  <Linkedin className="w-4 h-4 text-slate-500 group-hover:text-sky-600" />
+                  <Linkedin className="w-4 h-4 text-slate-500 group-hover:text-[#B84A24]" />
                   <span>LinkedIn</span>
                   <ArrowUpRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity" />
                 </a>
@@ -110,9 +110,9 @@ export const Footer: React.FC = () => {
               <li>
                 <a
                   href={emailHref}
-                  className="inline-flex items-center gap-2 hover:text-sky-600 transition-colors group"
+                  className="inline-flex items-center gap-2 hover:text-[#B84A24] transition-colors group"
                 >
-                  <Mail className="w-4 h-4 text-slate-500 group-hover:text-sky-600" />
+                  <Mail className="w-4 h-4 text-slate-500 group-hover:text-[#B84A24]" />
                   <span>Email</span>
                   <ArrowUpRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity" />
                 </a>

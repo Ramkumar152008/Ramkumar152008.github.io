@@ -39,7 +39,7 @@ export const Navbar: React.FC = () => {
         {/* Brand / Logo */}
         <Link
           to="/"
-          className="group flex items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 rounded-xl p-1"
+          className="group flex items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B84A24] rounded-xl p-1"
           aria-label={`${PERSONAL_CONFIG.name} - Home`}
         >
           {/* RK Logo box */}
@@ -71,7 +71,7 @@ export const Navbar: React.FC = () => {
                   'px-3.5 py-1.5 text-xs font-semibold rounded-full transition-all duration-150',
                   isActive
                     ? 'bg-[#B84A24] text-white shadow-xs font-semibold'
-                    : 'text-[#524D49] hover:text-[#181816] hover:bg-white'
+                    : 'text-[#524D49] hover:text-[#181816] hover:bg-[#FBF9F6]'
                 )}
               >
                 {item.label}
@@ -108,7 +108,7 @@ export const Navbar: React.FC = () => {
         <div className="flex items-center gap-2 md:hidden">
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="p-2 text-slate-600 hover:text-slate-900 rounded-xl bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-sky-500"
+            className="p-2 text-slate-600 hover:text-slate-900 rounded-xl bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#B84A24]"
             aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
             aria-expanded={mobileMenuOpen}
           >
@@ -119,10 +119,10 @@ export const Navbar: React.FC = () => {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="md:hidden mt-3 p-4 rounded-2xl bg-white border border-slate-200 shadow-xl animate-fade-in space-y-3">
+        <div className="md:hidden mt-3 p-4 rounded-2xl bg-[#FBF9F6] border border-slate-200 shadow-xl animate-fade-in space-y-3">
           <div className="flex items-center justify-between pb-3 border-b border-slate-100">
-            <span className="text-xs font-medium text-sky-700 bg-sky-50 border border-sky-200 px-2.5 py-1 rounded-md flex items-center gap-1.5">
-              <Sparkles className="w-3.5 h-3.5 text-sky-500" />
+            <span className="text-xs font-medium text-[#973311] bg-[#FFECE7] border border-[#E6E1DA] px-2.5 py-1 rounded-md flex items-center gap-1.5">
+              <Sparkles className="w-3.5 h-3.5 text-[#B84A24]" />
               {PERSONAL_CONFIG.statusBadge}
             </span>
           </div>
@@ -140,7 +140,7 @@ export const Navbar: React.FC = () => {
                   className={cn(
                     'px-3.5 py-2.5 rounded-xl text-sm font-medium transition-colors',
                     isActive
-                      ? 'bg-sky-50 text-sky-700 font-semibold border border-sky-100'
+                      ? 'bg-[#FFECE7] text-[#973311] font-semibold border border-[#F6ECE6]'
                       : 'text-slate-600 hover:text-slate-900 hover:bg-slate-50'
                   )}
                 >

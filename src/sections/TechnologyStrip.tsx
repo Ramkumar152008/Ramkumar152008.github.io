@@ -16,9 +16,9 @@ import {
 
 export const TechnologyStrip: React.FC = () => {
   const techIcons: Record<string, React.ReactNode> = {
-    Python: <Code2 className="w-4 h-4 text-sky-600" />,
-    React: <Layers className="w-4 h-4 text-sky-500" />,
-    TypeScript: <FileCode2 className="w-4 h-4 text-blue-600" />,
+    Python: <Code2 className="w-4 h-4 text-[#B84A24]" />,
+    React: <Layers className="w-4 h-4 text-[#B84A24]" />,
+    TypeScript: <FileCode2 className="w-4 h-4 text-[#B84A24]" />,
     'Node.js': <Server className="w-4 h-4 text-emerald-600" />,
     FastAPI: <Zap className="w-4 h-4 text-teal-600" />,
     'Tailwind CSS': <Palette className="w-4 h-4 text-cyan-500" />,
@@ -44,9 +44,9 @@ export const TechnologyStrip: React.FC = () => {
           {PERSONAL_CONFIG.technologies.map((tech) => (
             <div
               key={tech.name}
-              className="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-slate-200/90 shadow-xs hover:border-sky-300 hover:shadow-card-hover transition-all duration-150 group"
+              className="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#FBF9F6] border border-slate-200/90 shadow-xs hover:border-[#D96B43] hover:shadow-card-hover transition-all duration-150 group"
             >
-              <div className="p-1 rounded-md bg-slate-50 group-hover:bg-sky-50 transition-colors">
+              <div className="p-1 rounded-md bg-slate-50 group-hover:bg-[#FFECE7] transition-colors">
                 {techIcons[tech.name] || <Terminal className="w-4 h-4 text-slate-600" />}
               </div>
               <div className="flex flex-col">

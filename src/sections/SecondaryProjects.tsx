@@ -20,17 +20,17 @@ export const SecondaryProjects: React.FC = () => {
           {secondaryProjects.map((project) => (
             <div
               key={project.id}
-              className="p-6 rounded-2xl bg-white border border-slate-200 hover:border-sky-300 hover:shadow-card-hover transition-all duration-200 shadow-card flex flex-col justify-between group"
+              className="p-6 rounded-2xl bg-[#FBF9F6] border border-slate-200 hover:border-[#D96B43] hover:shadow-card-hover transition-all duration-200 shadow-card flex flex-col justify-between group"
             >
               <div>
                 <div className="flex items-center justify-between gap-2 mb-3">
-                  <span className="text-xs font-bold text-sky-700 bg-sky-50 px-2.5 py-0.5 rounded border border-sky-200 uppercase tracking-wider">
+                  <span className="text-xs font-bold text-[#973311] bg-[#FFECE7] px-2.5 py-0.5 rounded border border-[#E6E1DA] uppercase tracking-wider">
                     {project.category}
                   </span>
                   <span className="text-xs font-semibold text-slate-400">{project.number}</span>
                 </div>
 
-                <h3 className="text-lg font-bold text-slate-900 tracking-tight mb-2 group-hover:text-sky-600 transition-colors">
+                <h3 className="text-lg font-bold text-slate-900 tracking-tight mb-2 group-hover:text-[#B84A24] transition-colors">
                   {project.name}
                 </h3>
 
@@ -56,7 +56,7 @@ export const SecondaryProjects: React.FC = () => {
                 {project.caseStudy ? (
                   <Link
                     to={`/projects/${project.slug}`}
-                    className="inline-flex items-center gap-1 font-semibold text-sky-600 hover:text-sky-800 transition-colors"
+                    className="inline-flex items-center gap-1 font-semibold text-[#B84A24] hover:text-[#973311] transition-colors"
                   >
                     <span>View Overview</span>
                     <ArrowRight className="w-3.5 h-3.5" />
@@ -70,7 +70,7 @@ export const SecondaryProjects: React.FC = () => {
                     href={project.githubUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="p-1.5 rounded-lg bg-slate-50 text-slate-600 hover:text-sky-600 hover:bg-sky-50 border border-slate-200 transition-colors"
+                    className="p-1.5 rounded-lg bg-slate-50 text-slate-600 hover:text-[#B84A24] hover:bg-[#FFECE7] border border-slate-200 transition-colors"
                     aria-label={`${project.name} GitHub Repository`}
                   >
                     <Github className="w-4 h-4" />

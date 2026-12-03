@@ -28,7 +28,7 @@ export const SectionHeading: React.FC<SectionHeadingProps> = ({
     >
       {eyebrow && (
         <div className={cn('flex items-center gap-2 mb-3', align === 'center' ? 'justify-center' : 'justify-start')}>
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-sky-50 border border-sky-200/80 text-xs font-semibold uppercase tracking-wider text-sky-700">
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-[#FFECE7] border border-[#E6E1DA]/80 text-xs font-semibold uppercase tracking-wider text-[#973311]">
             {eyebrow}
           </span>
         </div>
